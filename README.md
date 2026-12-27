@@ -56,7 +56,7 @@ All options can be omitted.
 | `:episode:` | First line of the heading | not shown |
 | `:subtitle:` | Second line of the heading | not shown |
 | `:duration:` | Seconds the text takes to scroll; smaller is faster | `120` (`100` on screens up to 720px wide) |
-| `:height:` | Height with a CSS unit, such as `480px` or `75vh` | set by `starwarsintro.css` |
+| `:height:` | Height with a CSS unit, such as `480px` or `75vh` | `480px`, or `700px` in slides |
 | `:align:` | `left`, `center` or `justify` | `justify` |
 | `:class:` | Additional CSS classes | none |
 | `:name:` | Reference name | none |
@@ -80,6 +80,10 @@ Opening
    It is a period of documentation.
 ```
 
+If you keep the section title, the bottom of the crawl is cut off at the default
+height. Set `:height: 580px` to fit both on the slide. Set `:height:` as well if
+you changed the slide height in `revealjs_script_conf`.
+
 ### Configuration
 
 | Name | Description |
@@ -98,8 +102,6 @@ starwarsintro_css_url = "starwarsintro.css"
 
 - In HTML documents the crawl starts when the page is loaded, so place it near
   the top of the page.
-- Set `:height:` when you omit `:intro-text:`. Nothing else gives the crawl a
-  height.
 - LaTeX, text, man, Texinfo and EPUB output contains the text without the
   effect.
 

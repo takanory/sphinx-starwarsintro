@@ -61,7 +61,7 @@ def test_html_output(build, builder):
     assert 'id="opening"' in root[0]
     assert "height: 75vh" in root[0]
     assert '<p class="intro-text">A long time ago</p>' in html
-    assert re.search(r'main-logo">\s*<img alt="SPHINX" src="[^"]*logo.png"', html)
+    assert re.search(r'main-logo"[^>]*>\s*<img alt="SPHINX" src="[^"]*logo.png"', html)
     assert "Episode IV<br />\nA &lt;New&gt; Release</p>" in html
     assert "animation-duration: 60s" in html
     assert "text-align: left" in html
@@ -87,6 +87,34 @@ def test_minimal(build):
         "text-align",
     ):
         assert absent not in html
+
+
+@pytest.mark.parametrize(
+    ("builder", "height"),
+    [
+        ("html", "480px"),
+        ("dirhtml", "480px"),
+        ("singlehtml", "480px"),
+        ("revealjs", "700px"),
+        ("dirrevealjs", "700px"),
+    ],
+)
+def test_default_height(build, builder, height):
+    html = (build(MINIMAL, builder).outdir / "index.html").read_text()
+    style = f"container-type: inline-size; height: {height}"
+    assert f'<div class="star-wars-intro" style="{style}">' in html
+
+
+@pytest.mark.parametrize(
+    ("text", "size"),
+    [("SPHINX", "15cqw"), ("SPHINX DOCS", "15cqw"), ("A" * 13, "9.89cqw")],
+)
+def test_text_logo(build, text, size):
+    source = MINIMAL.replace("intro::\n", f"intro::\n   :logo: {text} <&>\n")
+    html = (build(source).outdir / "index.html").read_text()
+    logo = re.search(r'<div class="main-logo" style="([^"]*)">\s*([^\n]*)</div>', html)
+    assert f"font-size: {size};" in logo[1]
+    assert logo[2] == f"{text} &lt;&amp;&gt;"
 
 
 @pytest.mark.parametrize("option", ["episode", "subtitle"])
