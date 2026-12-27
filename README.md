@@ -16,7 +16,7 @@ The package is not on PyPI yet. Install it from GitHub:
 pip install git+https://github.com/takanory/sphinx-starwarsintro.git
 ```
 
-It requires Python 3.9 or later and Sphinx 7 or later.
+It requires Python 3.11 or later and Sphinx 8 or later.
 
 ## Usage
 
