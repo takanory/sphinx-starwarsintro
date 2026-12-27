@@ -1,16 +1,30 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
 name = "sphinx-starwarsintro"
 version = "0.1.0"
 description = "Star Wars-style opening crawl for Sphinx documents and sphinx-revealjs slides"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Takanori Suzuki" }]
+keywords = ["sphinx", "sphinx-extension", "revealjs", "animation"]
+classifiers = [
+  "Framework :: Sphinx :: Extension",
+  "Programming Language :: Python :: 3",
+  "Topic :: Documentation :: Sphinx",
+]
 requires-python = ">=3.9"
 dependencies = ["Sphinx>=7"]
 
 [project.optional-dependencies]
 test = ["pytest", "sphinx-revealjs>=3"]
+
+[project.urls]
+Repository = "https://github.com/takanory/sphinx-starwarsintro"
+Issues = "https://github.com/takanory/sphinx-starwarsintro/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/sphinx_starwarsintro"]
