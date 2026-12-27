@@ -18,7 +18,7 @@ Title
    :episode: Episode IV
    :subtitle: A <New> Release
    :duration: 60
-   :height: 75vh
+   :height: 600
    :align: left
    :class: extra
    :name: opening
@@ -59,7 +59,7 @@ def test_html_output(build, builder):
     root = re.search(r'<div class="([^"]*star-wars-intro[^"]*)"[^>]*>', html)
     assert {"star-wars-intro", "extra"} <= set(root[1].split())
     assert 'id="opening"' in root[0]
-    assert "height: 75vh" in root[0]
+    assert "height: 600px" in root[0]
     assert '<p class="intro-text">A long time ago</p>' in html
     assert re.search(r'main-logo"[^>]*>\s*<img alt="SPHINX" src="[^"]*logo.png"', html)
     assert '<div class="line">Episode IV</div>' in html
@@ -108,7 +108,7 @@ def test_default_height(build, builder, height):
 
 @pytest.mark.parametrize(
     ("text", "size"),
-    [("SPHINX", "15cqw"), ("SPHINX DOCS", "15cqw"), ("A" * 13, "9.89cqw")],
+    [("SPHINX", "15cqw"), ("SPHINX DOCS", "15cqw"), ("A" * 13, "6.92cqw")],
 )
 def test_text_logo(build, text, size):
     source = MINIMAL.replace("intro::\n", f"intro::\n   :logo: {text} <&>\n")

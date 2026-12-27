@@ -55,8 +55,8 @@ All options can be omitted.
 | `:logo-image:` | Path to a logo image, resolved like the `image` directive | not shown |
 | `:episode:` | First line of the heading | not shown |
 | `:subtitle:` | Second line of the heading | not shown |
-| `:duration:` | Seconds the text takes to scroll; smaller is faster | `120` (`100` on screens up to 720px wide) |
-| `:height:` | Height with a CSS unit, such as `480px` or `75vh` | `480px`, or `700px` in slides |
+| `:duration:` | Whole seconds the text takes to scroll; smaller is faster | `120` (`100` on screens up to 720px wide) |
+| `:height:` | Height, such as `480px`; the unit defaults to `px` | `480px`, or `700px` in slides |
 | `:align:` | `left`, `center` or `justify` | `justify` |
 | `:class:` | Additional CSS classes | none |
 | `:name:` | Reference name | none |

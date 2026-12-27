@@ -2,9 +2,6 @@
 
 from __future__ import annotations
 
-import math
-import re
-import unicodedata
 from typing import TYPE_CHECKING, Any, ClassVar
 
 from docutils import nodes
@@ -28,49 +25,10 @@ LOGO_STYLE = (
     "display: flex; align-items: center; justify-content: center; "
     "width: auto; margin: 0"
 )
-HEIGHT_PATTERN = re.compile(r"\d+(\.\d+)?(px|em|rem|vh|svh|dvh|vw|%)")
 
 
 class star_wars_intro(nodes.General, nodes.Element):
     """A ``<div>`` of the crawl. Other formats render only its children."""
-
-
-def duration_option(argument: str) -> str:
-    """Accept a positive number of seconds."""
-    value = directives.unchanged_required(argument).strip()
-    try:
-        seconds = float(value)
-    except ValueError:
-        seconds = 0
-    if not math.isfinite(seconds) or seconds <= 0:
-        raise ValueError(f"must be a positive number of seconds: {value!r}")
-    return f"{seconds:g}s"
-
-
-def height_option(argument: str) -> str:
-    """Accept a CSS length with a unit."""
-    value = directives.unchanged_required(argument).strip()
-    if not HEIGHT_PATTERN.fullmatch(value):
-        raise ValueError(f"must be a CSS length such as 480px or 75vh: {value!r}")
-    return value
-
-
-def align_option(argument: str) -> str:
-    """Accept a supported text alignment."""
-    return directives.choice(argument, ("left", "center", "justify"))
-
-
-def logo_font_size(text: str) -> str:
-    """Return a size, relative to the crawl width, that fits the longest word."""
-
-    def width(word: str) -> float:
-        # Approximate widths in em: full-width characters and bold capitals.
-        return sum(
-            1 if unicodedata.east_asian_width(char) in "WF" else 0.7 for char in word
-        )
-
-    longest = max(width(word) for word in text.split())
-    return f"{min(15, 90 / longest):.3g}cqw"
 
 
 class StarWarsIntro(SphinxDirective):
@@ -83,9 +41,9 @@ class StarWarsIntro(SphinxDirective):
         "logo-image": directives.uri,
         "episode": directives.unchanged_required,
         "subtitle": directives.unchanged_required,
-        "duration": duration_option,
-        "height": height_option,
-        "align": align_option,
+        "duration": directives.positive_int,
+        "height": lambda arg: directives.length_or_percentage_or_unitless(arg, "px"),
+        "align": lambda arg: directives.choice(arg, ("left", "center", "justify")),
         "class": directives.class_option,
         "name": directives.unchanged,
     }
@@ -117,7 +75,9 @@ class StarWarsIntro(SphinxDirective):
             style = f"inset: 0 19%; {LOGO_STYLE}"
         elif text:
             content = nodes.paragraph(text, text)
-            style = f"inset: 0; font-size: {logo_font_size(text)}; {LOGO_STYLE}"
+            # Shrink the text until its longest word fits, at 1em per character.
+            size = min(15, 90 / max(map(len, text.split())))
+            style = f"inset: 0; font-size: {size:.3g}cqw; {LOGO_STYLE}"
         else:
             return []
         self.set_source_info(content)
@@ -127,7 +87,7 @@ class StarWarsIntro(SphinxDirective):
         """Build the scrolling part: the heading and the body."""
         title = star_wars_intro(classes=["title-content"])
         if "duration" in self.options:
-            title["style"] = f"animation-duration: {self.options['duration']}"
+            title["style"] = f"animation-duration: {self.options['duration']}s"
         lines = [self.options[k] for k in ("episode", "subtitle") if k in self.options]
         if lines:
             title += self.header(lines)
