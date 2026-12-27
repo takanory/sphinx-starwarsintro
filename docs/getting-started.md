@@ -40,20 +40,6 @@ Use the `star-wars-intro` directive:
 ::::{tab-set}
 :sync-group: markup
 
-:::{tab-item} reStructuredText
-:sync: rst
-
-```rst
-.. star-wars-intro::
-   :logo: SPHINX
-   :episode: Episode IV
-   :subtitle: A New Release
-
-   It is a period of **documentation**. Rebel writers, striking
-   from a hidden repository, have won their first victory.
-```
-:::
-
 :::{tab-item} Markdown
 :sync: md
 
@@ -63,10 +49,24 @@ Use the `star-wars-intro` directive:
 :episode: Episode IV
 :subtitle: A New Release
 
-It is a period of **documentation**. Rebel writers, striking
+It is a period of documentation. Rebel writers, striking
 from a hidden repository, have won their first victory.
 ```
 ````
+:::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```rst
+.. star-wars-intro::
+   :logo: SPHINX
+   :episode: Episode IV
+   :subtitle: A New Release
+
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
+```
 :::
 ::::
 
@@ -76,9 +76,10 @@ paragraphs, emphasis and links. Everything else is set with {doc}`options
 
 ## Build
 
-Build HTML documents or slides as usual:
+Build HTML documents or slides with the `Makefile` that `sphinx-quickstart`
+creates:
 
 ```bash
-sphinx-build -b html . _build/html
-sphinx-build -b revealjs . _build/revealjs
+make html
+make revealjs
 ```

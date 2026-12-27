@@ -14,7 +14,7 @@
 :subtitle: A New Release
 :duration: 60
 
-It is a period of **documentation**. Rebel writers, striking
+It is a period of documentation. Rebel writers, striking
 from a hidden repository, have won their first victory.
 
 During the battle, they managed to publish the secret plans
@@ -29,6 +29,6 @@ to the ultimate extension.
 :subtitle: The Build Strikes Back
 :duration: 60
 
-It is a dark time for the **documentation**. Warnings have driven
+It is a dark time for the documentation. Warnings have driven
 the writers from their hidden repository.
 ```

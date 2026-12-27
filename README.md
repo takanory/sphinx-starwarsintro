@@ -38,7 +38,7 @@ Then use the `star-wars-intro` directive:
    :episode: Episode IV
    :subtitle: A New Release
 
-   It is a period of **documentation**. Rebel writers, striking
+   It is a period of documentation. Rebel writers, striking
    from a hidden repository, have won their first victory.
 ```
 
@@ -49,16 +49,20 @@ configuration.
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -e '.[docs,test]'
-.venv/bin/pytest
+source .venv/bin/activate
+pip install -e '.[docs,test]'
+pytest
 ```
 
 Build the documentation, then the example slides that it embeds:
 
 ```bash
-.venv/bin/sphinx-build docs docs/_build/html
-.venv/bin/sphinx-build -b revealjs docs/slides docs/_build/html/slides
+cd docs
+make html
+make revealjs
 ```
+
+Open `docs/_build/html/index.html` to see the result.
 
 ## License
 

@@ -18,24 +18,6 @@ To give the whole slide to the crawl, put it after a `revealjs-break` with
 ::::{tab-set}
 :sync-group: markup
 
-:::{tab-item} reStructuredText
-:sync: rst
-
-```rst
-Opening
--------
-
-.. revealjs-break::
-   :notitle:
-
-.. star-wars-intro::
-   :episode: Episode IV
-   :subtitle: A New Release
-
-   It is a period of documentation.
-```
-:::
-
 :::{tab-item} Markdown
 :sync: md
 
@@ -54,6 +36,24 @@ It is a period of documentation.
 ```
 ````
 :::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```rst
+Opening
+-------
+
+.. revealjs-break::
+   :notitle:
+
+.. star-wars-intro::
+   :episode: Episode IV
+   :subtitle: A New Release
+
+   It is a period of documentation.
+```
+:::
 ::::
 
 ## With the slide title
@@ -63,22 +63,6 @@ is cut off below a title. Set `height` to fit both:
 
 ::::{tab-set}
 :sync-group: markup
-
-:::{tab-item} reStructuredText
-:sync: rst
-
-```rst
-With a title
-------------
-
-.. star-wars-intro::
-   :height: 580px
-   :episode: Episode V
-   :subtitle: The Build Strikes Back
-
-   It is a dark time for the documentation.
-```
-:::
 
 :::{tab-item} Markdown
 :sync: md
@@ -94,6 +78,22 @@ With a title
 It is a dark time for the documentation.
 ```
 ````
+:::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```rst
+With a title
+------------
+
+.. star-wars-intro::
+   :height: 580px
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
+
+   It is a dark time for the documentation.
+```
 :::
 ::::
 

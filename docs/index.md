@@ -11,7 +11,7 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 :subtitle: A New Release
 :duration: 60
 
-It is a period of **documentation**. Rebel writers, striking
+It is a period of documentation. Rebel writers, striking
 from a hidden repository, have won their first victory.
 
 During the battle, they managed to publish the secret plans

@@ -12,37 +12,17 @@ og:description: A Star Wars-style opening crawl in a Sphinx HTML document, with 
 :subtitle: A New Release
 :duration: 60
 
-It is a period of **documentation**. Rebel writers, striking
+It is a period of documentation. Rebel writers, striking
 from a hidden repository, have won their first victory.
 
 During the battle, they managed to publish the secret plans
-to the ultimate [extension](https://www.sphinx-doc.org/).
+to the ultimate extension.
 ```
 
 Reload the page to play the crawl again. It is written like this:
 
 ::::{tab-set}
 :sync-group: markup
-
-:::{tab-item} reStructuredText
-:sync: rst
-
-```rst
-.. star-wars-intro::
-   :intro-text: A long time ago in a galaxy far, far away....
-   :logo: SPHINX DOCS
-   :logo-image: images/logo.svg
-   :episode: Episode IV
-   :subtitle: A New Release
-   :duration: 60
-
-   It is a period of **documentation**. Rebel writers, striking
-   from a hidden repository, have won their first victory.
-
-   During the battle, they managed to publish the secret plans
-   to the ultimate `extension <https://www.sphinx-doc.org/>`_.
-```
-:::
 
 :::{tab-item} Markdown
 :sync: md
@@ -56,13 +36,33 @@ Reload the page to play the crawl again. It is written like this:
 :subtitle: A New Release
 :duration: 60
 
-It is a period of **documentation**. Rebel writers, striking
+It is a period of documentation. Rebel writers, striking
 from a hidden repository, have won their first victory.
 
 During the battle, they managed to publish the secret plans
-to the ultimate [extension](https://www.sphinx-doc.org/).
+to the ultimate extension.
 ```
 ````
+:::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```rst
+.. star-wars-intro::
+   :intro-text: A long time ago in a galaxy far, far away....
+   :logo: SPHINX DOCS
+   :logo-image: images/logo.svg
+   :episode: Episode IV
+   :subtitle: A New Release
+   :duration: 60
+
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
+
+   During the battle, they managed to publish the secret plans
+   to the ultimate extension.
+```
 :::
 ::::
 
