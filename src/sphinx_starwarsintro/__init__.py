@@ -42,7 +42,7 @@ class StarWarsIntro(SphinxDirective):
         "episode": directives.unchanged_required,
         "subtitle": directives.unchanged_required,
         "duration": directives.positive_int,
-        "height": lambda arg: directives.length_or_percentage_or_unitless(arg, "px"),
+        "height": directives.length_or_percentage_or_unitless,
         "align": lambda arg: directives.choice(arg, ("left", "center", "justify")),
         "class": directives.class_option,
         "name": directives.unchanged,

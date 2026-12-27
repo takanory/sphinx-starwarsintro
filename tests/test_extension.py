@@ -18,7 +18,7 @@ Title
    :episode: Episode IV
    :subtitle: A <New> Release
    :duration: 60
-   :height: 600
+   :height: 600px
    :align: left
    :class: extra
    :name: opening

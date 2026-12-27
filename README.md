@@ -56,7 +56,7 @@ All options can be omitted.
 | `:episode:` | First line of the heading | not shown |
 | `:subtitle:` | Second line of the heading | not shown |
 | `:duration:` | Whole seconds the text takes to scroll; smaller is faster | `120` (`100` on screens up to 720px wide) |
-| `:height:` | Height, such as `480px`; the unit defaults to `px` | `480px`, or `700px` in slides |
+| `:height:` | Height with a unit, such as `480px` | `480px`, or `700px` in slides |
 | `:align:` | `left`, `center` or `justify` | `justify` |
 | `:class:` | Additional CSS classes | none |
 | `:name:` | Reference name | none |
