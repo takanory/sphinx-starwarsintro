@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import posixpath
 from typing import TYPE_CHECKING, Any, ClassVar
 
 from docutils import nodes
@@ -110,7 +111,7 @@ class StarWarsIntro(SphinxDirective):
 
 
 def is_revealjs(builder: Any) -> bool:
-    return hasattr(builder, "revealjs_context")
+    return builder.name in ("revealjs", "dirrevealjs")
 
 
 def visit_div(self: Any, node: star_wars_intro) -> None:
@@ -127,10 +128,6 @@ def visit_div(self: Any, node: star_wars_intro) -> None:
             )
         attrs = {"style": style} if style else {}
         self.body.append(self.starttag(node, "div", **attrs))
-        if "main-logo" in node["classes"] and isinstance(node[0], nodes.paragraph):
-            # Themes add margins to <p>, so write the text directly.
-            self.body.append(f"{self.encode(node.astext())}</div>\n")
-            raise nodes.SkipNode
 
 
 def depart_div(self: Any, node: star_wars_intro) -> None:
@@ -152,21 +149,20 @@ def add_css(
     """Load the stylesheet only on pages that contain a crawl."""
     if doctree is None or app.builder.name == "epub":
         return
-    if next(iter(doctree.findall(star_wars_intro)), None) is None:
+    if not any(doctree.findall(star_wars_intro)):
         return
     url = app.config.starwarsintro_css_url
     if is_revealjs(app.builder):
         # sphinx-revealjs copies the stylesheet list before Sphinx resets it for
         # the next page, so app.add_css_file() would leak into later pages.
-        if "://" not in url and not url.startswith("/"):
-            url = f"_static/{url}"
+        if "://" not in url:
+            url = posixpath.join("_static", url)
         context["css_files"].append(url)
     else:
         app.add_css_file(url, priority=900)
 
 
 def setup(app: Sphinx) -> dict[str, Any]:
-    app.require_sphinx("7.0")
     app.add_config_value("starwarsintro_css_url", DEFAULT_CSS_URL, "html")
     app.add_node(
         star_wars_intro,
@@ -180,7 +176,6 @@ def setup(app: Sphinx) -> dict[str, Any]:
     app.connect("html-page-context", add_css)
     return {
         "version": __version__,
-        "env_version": 1,
         "parallel_read_safe": True,
         "parallel_write_safe": True,
     }
