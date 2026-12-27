@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import math
 import re
+import unicodedata
 from typing import TYPE_CHECKING, Any, ClassVar
 
 from docutils import nodes
@@ -19,6 +20,17 @@ DEFAULT_CSS_URL = (
     "https://cdn.jsdelivr.net/npm/"
     "@goboldlyforward/starwarsintro@1.1.0/starwarsintro.css"
 )
+DEFAULT_HEIGHT = "480px"
+DEFAULT_SLIDE_HEIGHT = "700px"  # The default slide height of sphinx-revealjs.
+# Center the logo in the crawl. starwarsintro.css sizes and places it by the
+# surrounding text and the window, so it overflows in slides and narrow pages.
+LOGO_STYLES = {
+    "display": "flex",
+    "align_items": "center",
+    "justify_content": "center",
+    "width": "auto",
+    "margin": "0",
+}
 HEIGHT_PATTERN = re.compile(r"\d+(\.\d+)?(px|em|rem|vh|svh|dvh|vw|%)")
 
 
@@ -51,6 +63,19 @@ def align_option(argument: str) -> str:
     return directives.choice(argument, ("left", "center", "justify"))
 
 
+def logo_font_size(text: str) -> str:
+    """Return a size, relative to the crawl width, that fits the longest word."""
+
+    def width(word: str) -> float:
+        # Approximate widths in em: full-width characters and bold capitals.
+        return sum(
+            1 if unicodedata.east_asian_width(char) in "WF" else 0.7 for char in word
+        )
+
+    longest = max(width(word) for word in text.split())
+    return f"{min(15, 90 / longest):.3g}cqw"
+
+
 class StarWarsIntro(SphinxDirective):
     """The ``star-wars-intro`` directive."""
 
@@ -70,7 +95,9 @@ class StarWarsIntro(SphinxDirective):
 
     def run(self) -> list[nodes.Node]:
         self.assert_has_content()
-        root = self.div("star-wars-intro", height=self.options.get("height"))
+        root = self.div("star-wars-intro")
+        if "height" in self.options:
+            root["height"] = self.options["height"]
         root["classes"] += self.options.get("class", [])
         if "intro-text" in self.options:
             root += self.paragraph("intro-text", self.options["intro-text"])
@@ -82,13 +109,15 @@ class StarWarsIntro(SphinxDirective):
     def logo(self) -> list[nodes.Node]:
         """Build the logo from an image or text, if either is given."""
         text = self.options.get("logo", "")
-        logo = self.div("main-logo")
         if "logo-image" in self.options:
             # A regular image node, so Sphinx resolves and copies the file.
             image = nodes.image(uri=self.options["logo-image"], alt=text)
             self.set_source_info(image)
+            logo = self.div("main-logo", inset="0 19%", **LOGO_STYLES)
             logo += image
         elif text:
+            size = logo_font_size(text)
+            logo = self.div("main-logo", inset="0", font_size=size, **LOGO_STYLES)
             logo += self.paragraph("logo-text", text)
         else:
             return []
@@ -134,11 +163,28 @@ class StarWarsIntro(SphinxDirective):
         return node
 
 
+def is_revealjs(builder: Any) -> bool:
+    return hasattr(builder, "revealjs_context")
+
+
 def visit_div(self: Any, node: star_wars_intro) -> None:
     # EPUB shares the HTML visitors, but readers cannot be relied on to animate.
     if self.builder.name != "epub":
-        attrs = {"style": node["style"]} if "style" in node else {}
+        style = node.get("style")
+        if "star-wars-intro" in node["classes"]:
+            # Chosen here because builders share the parsed document.
+            slide = is_revealjs(self.builder)
+            default = DEFAULT_SLIDE_HEIGHT if slide else DEFAULT_HEIGHT
+            # The container makes cqw units relative to the width of the crawl.
+            style = (
+                f"container-type: inline-size; height: {node.get('height', default)}"
+            )
+        attrs = {"style": style} if style else {}
         self.body.append(self.starttag(node, "div", **attrs))
+        if "main-logo" in node["classes"] and isinstance(node[0], nodes.paragraph):
+            # Themes add margins to <p>, so write the text directly.
+            self.body.append(f"{self.encode(node.astext())}</div>\n")
+            raise nodes.SkipNode
 
 
 def depart_div(self: Any, node: star_wars_intro) -> None:
@@ -163,7 +209,7 @@ def add_css(
     if next(iter(doctree.findall(star_wars_intro)), None) is None:
         return
     url = app.config.starwarsintro_css_url
-    if hasattr(app.builder, "revealjs_context"):
+    if is_revealjs(app.builder):
         # sphinx-revealjs copies the stylesheet list before Sphinx resets it for
         # the next page, so app.add_css_file() would leak into later pages.
         if "://" not in url and not url.startswith("/"):
