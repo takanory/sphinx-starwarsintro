@@ -113,7 +113,7 @@ def test_default_height(build, builder, height):
 def test_text_logo(build, text, size):
     source = MINIMAL.replace("intro::\n", f"intro::\n   :logo: {text} <&>\n")
     html = (build(source).outdir / "index.html").read_text()
-    logo = re.search(r'<div class="main-logo" style="([^"]*)">\s*([^\n]*)</div>', html)
+    logo = re.search(r'<div class="main-logo" style="([^"]*)">\s*<p>([^\n]*)</p>', html)
     assert f"font-size: {size};" in logo[1]
     assert logo[2] == f"{text} &lt;&amp;&gt;"
 
