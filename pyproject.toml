@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sphinx-starwarsintro"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Star Wars-style opening crawl for Sphinx documents and sphinx-revealjs slides"
 readme = "README.md"
 license = "MIT"
@@ -25,6 +25,9 @@ test = ["pytest", "sphinx-revealjs>=3"]
 [project.urls]
 Repository = "https://github.com/takanory/sphinx-starwarsintro"
 Issues = "https://github.com/takanory/sphinx-starwarsintro/issues"
+
+[tool.hatch.version]
+path = "src/sphinx_starwarsintro/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/sphinx_starwarsintro"]

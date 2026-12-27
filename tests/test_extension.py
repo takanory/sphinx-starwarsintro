@@ -79,7 +79,13 @@ def test_css_only_on_pages_with_a_crawl(build, builder):
 
 def test_minimal(build):
     html = (build(MINIMAL).outdir / "index.html").read_text()
-    for absent in ("intro-text", "main-logo", "content-header", "animation-duration", "text-align"):
+    for absent in (
+        "intro-text",
+        "main-logo",
+        "content-header",
+        "animation-duration",
+        "text-align",
+    ):
         assert absent not in html
 
 
@@ -107,7 +113,13 @@ def test_css_url(build, builder, url, expected):
 
 @pytest.mark.parametrize(
     "option",
-    ["duration: 0", "duration: fast", "duration: nan", "height: 1px;color:red", "align: up"],
+    [
+        "duration: 0",
+        "duration: fast",
+        "duration: nan",
+        "height: 1px;color:red",
+        "align: up",
+    ],
 )
 def test_invalid_options(build, option):
     app = build(MINIMAL.replace("intro::\n", f"intro::\n   :{option}\n"))
@@ -116,10 +128,17 @@ def test_invalid_options(build, option):
 
 @pytest.mark.parametrize(
     ("builder", "pattern"),
-    [("text", "*.txt"), ("latex", "*.tex"), ("man", "*.1"), ("texinfo", "*.texi"), ("epub", "index.xhtml")],
+    [
+        ("text", "*.txt"),
+        ("latex", "*.tex"),
+        ("man", "*.1"),
+        ("texinfo", "*.texi"),
+        ("epub", "index.xhtml"),
+    ],
 )
 def test_other_formats_keep_the_text(build, builder, pattern):
     app = build(FULL, builder)
     output = "".join(p.read_text() for p in app.outdir.glob(pattern))
-    assert "Episode IV" in output and "documentation" in output
+    assert "Episode IV" in output
+    assert "documentation" in output
     assert "star-wars-intro" not in output

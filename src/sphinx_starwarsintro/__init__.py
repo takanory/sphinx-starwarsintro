@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import math
 import re
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, ClassVar
 
 from docutils import nodes
 from docutils.parsers.rst import directives
@@ -23,11 +23,7 @@ HEIGHT_PATTERN = re.compile(r"\d+(\.\d+)?(px|em|rem|vh|svh|dvh|vw|%)")
 
 
 class star_wars_intro(nodes.General, nodes.Element):
-    """The whole crawl."""
-
-
-class star_wars_intro_part(nodes.General, nodes.Element):
-    """A ``<div>`` inside the crawl. Other formats render only its children."""
+    """A ``<div>`` of the crawl. Other formats render only its children."""
 
 
 def duration_option(argument: str) -> str:
@@ -39,7 +35,7 @@ def duration_option(argument: str) -> str:
         seconds = 0
     if not math.isfinite(seconds) or seconds <= 0:
         raise ValueError(f"must be a positive number of seconds: {value!r}")
-    return f"{seconds:g}"
+    return f"{seconds:g}s"
 
 
 def height_option(argument: str) -> str:
@@ -51,6 +47,7 @@ def height_option(argument: str) -> str:
 
 
 def align_option(argument: str) -> str:
+    """Accept a supported text alignment."""
     return directives.choice(argument, ("left", "center", "justify"))
 
 
@@ -58,7 +55,7 @@ class StarWarsIntro(SphinxDirective):
     """The ``star-wars-intro`` directive."""
 
     has_content = True
-    option_spec = {
+    option_spec: ClassVar[dict[str, Any]] = {
         "intro-text": directives.unchanged_required,
         "logo": directives.unchanged_required,
         "logo-image": directives.uri,
@@ -73,36 +70,57 @@ class StarWarsIntro(SphinxDirective):
 
     def run(self) -> list[nodes.Node]:
         self.assert_has_content()
-        root = star_wars_intro()
-        self.set_source_info(root)
-        if "height" in self.options:
-            root["style"] = f"height: {self.options['height']}"
-
+        root = self.div("star-wars-intro", height=self.options.get("height"))
+        root["classes"] += self.options.get("class", [])
         if "intro-text" in self.options:
             root += self.paragraph("intro-text", self.options["intro-text"])
+        root += self.logo()
+        root += self.main_content()
+        self.add_name(root)
+        return [root]
 
-        logo = self.logo()
-        if logo is not None:
-            root += star_wars_intro_part("", logo, classes=["main-logo"])
+    def logo(self) -> list[nodes.Node]:
+        """Build the logo from an image or text, if either is given."""
+        text = self.options.get("logo", "")
+        logo = self.div("main-logo")
+        if "logo-image" in self.options:
+            # A regular image node, so Sphinx resolves and copies the file.
+            image = nodes.image(uri=self.options["logo-image"], alt=text)
+            self.set_source_info(image)
+            logo += image
+        elif text:
+            logo += self.paragraph("logo-text", text)
+        else:
+            return []
+        return [logo]
 
-        root["classes"] += self.options.get("class", [])
-
-        title = star_wars_intro_part(classes=["title-content"])
-        if "duration" in self.options:
-            title["style"] = f"animation-duration: {self.options['duration']}s"
+    def main_content(self) -> nodes.Element:
+        """Build the scrolling part: the heading and the body."""
+        title = self.div(
+            "title-content", animation_duration=self.options.get("duration")
+        )
         header = [self.options[k] for k in ("episode", "subtitle") if k in self.options]
         if header:
             title += self.paragraph("content-header", *header)
-        body = star_wars_intro_part(classes=["content-body"])
+        body = self.div("content-body")
         self.state.nested_parse(self.content, self.content_offset, body)
         title += body
-        main = star_wars_intro_part("", title, classes=["main-content"])
-        if "align" in self.options:
-            main["style"] = f"text-align: {self.options['align']}"
-        root += main
+        main = self.div("main-content", text_align=self.options.get("align"))
+        main += title
+        return main
 
-        self.add_name(root)
-        return [root]
+    def div(self, class_name: str, **styles: str | None) -> star_wars_intro:
+        """Build a ``<div>`` with an inline style for each value that is given."""
+        node = star_wars_intro(classes=[class_name])
+        self.set_source_info(node)
+        style = "; ".join(
+            f"{name.replace('_', '-')}: {value}"
+            for name, value in styles.items()
+            if value
+        )
+        if style:
+            node["style"] = style
+        return node
 
     def paragraph(self, class_name: str, *lines: str) -> nodes.paragraph:
         """Build a paragraph with a line break between the lines."""
@@ -115,37 +133,20 @@ class StarWarsIntro(SphinxDirective):
             node += nodes.Text(line)
         return node
 
-    def logo(self) -> nodes.Node | None:
-        text = self.options.get("logo")
-        if "logo-image" in self.options:
-            # A regular image node, so Sphinx resolves and copies the file.
-            image = nodes.image(uri=self.options["logo-image"], alt=text or "")
-            self.set_source_info(image)
-            return image
-        if text:
-            return self.paragraph("logo-text", text)
-        return None
 
-
-def is_animated(translator: Any) -> bool:
+def visit_div(self: Any, node: star_wars_intro) -> None:
     # EPUB shares the HTML visitors, but readers cannot be relied on to animate.
-    return translator.builder.name != "epub"
-
-
-def visit_div(self: Any, node: nodes.Element) -> None:
-    if is_animated(self):
+    if self.builder.name != "epub":
         attrs = {"style": node["style"]} if "style" in node else {}
-        if isinstance(node, star_wars_intro):
-            attrs["CLASS"] = "star-wars-intro"
         self.body.append(self.starttag(node, "div", **attrs))
 
 
-def depart_div(self: Any, node: nodes.Element) -> None:
-    if is_animated(self):
+def depart_div(self: Any, node: star_wars_intro) -> None:
+    if self.builder.name != "epub":
         self.body.append("</div>\n")
 
 
-def pass_through(self: Any, node: nodes.Element) -> None:
+def pass_through(self: Any, node: star_wars_intro) -> None:
     """Render only the children."""
 
 
@@ -175,12 +176,14 @@ def add_css(
 def setup(app: Sphinx) -> dict[str, Any]:
     app.require_sphinx("7.0")
     app.add_config_value("starwarsintro_css_url", DEFAULT_CSS_URL, "html")
-    others = {
-        name: (pass_through, pass_through)
-        for name in ("latex", "text", "man", "texinfo")
-    }
-    app.add_node(star_wars_intro, html=(visit_div, depart_div), **others)
-    app.add_node(star_wars_intro_part, html=(visit_div, depart_div), **others)
+    app.add_node(
+        star_wars_intro,
+        html=(visit_div, depart_div),
+        latex=(pass_through, pass_through),
+        text=(pass_through, pass_through),
+        man=(pass_through, pass_through),
+        texinfo=(pass_through, pass_through),
+    )
     app.add_directive("star-wars-intro", StarWarsIntro)
     app.connect("html-page-context", add_css)
     return {
