@@ -62,7 +62,8 @@ def test_html_output(build, builder):
     assert "height: 75vh" in root[0]
     assert '<p class="intro-text">A long time ago</p>' in html
     assert re.search(r'main-logo"[^>]*>\s*<img alt="SPHINX" src="[^"]*logo.png"', html)
-    assert "Episode IV<br />\nA &lt;New&gt; Release</p>" in html
+    assert '<div class="line">Episode IV</div>' in html
+    assert '<div class="line">A &lt;New&gt; Release</div>' in html
     assert "animation-duration: 60s" in html
     assert "text-align: left" in html
     assert "<strong>documentation</strong>" in html
@@ -121,7 +122,8 @@ def test_text_logo(build, text, size):
 def test_single_header_line(build, option):
     source = MINIMAL.replace("intro::\n", f"intro::\n   :{option}: One\n")
     html = (build(source).outdir / "index.html").read_text()
-    assert '<p class="content-header">One</p>' in html
+    assert html.count('<div class="line">') == 1
+    assert '<div class="line">One</div>' in html
 
 
 @pytest.mark.parametrize("builder", ["html", "revealjs"])

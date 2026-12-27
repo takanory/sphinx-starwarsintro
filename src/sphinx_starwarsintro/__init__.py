@@ -24,13 +24,10 @@ DEFAULT_HEIGHT = "480px"
 DEFAULT_SLIDE_HEIGHT = "700px"  # The default slide height of sphinx-revealjs.
 # Center the logo in the crawl. starwarsintro.css sizes and places it by the
 # surrounding text and the window, so it overflows in slides and narrow pages.
-LOGO_STYLES = {
-    "display": "flex",
-    "align_items": "center",
-    "justify_content": "center",
-    "width": "auto",
-    "margin": "0",
-}
+LOGO_STYLE = (
+    "display: flex; align-items: center; justify-content: center; "
+    "width: auto; margin: 0"
+)
 HEIGHT_PATTERN = re.compile(r"\d+(\.\d+)?(px|em|rem|vh|svh|dvh|vw|%)")
 
 
@@ -95,12 +92,17 @@ class StarWarsIntro(SphinxDirective):
 
     def run(self) -> list[nodes.Node]:
         self.assert_has_content()
-        root = self.div("star-wars-intro")
+        root = star_wars_intro(
+            classes=["star-wars-intro", *self.options.get("class", [])]
+        )
+        self.set_source_info(root)
         if "height" in self.options:
             root["height"] = self.options["height"]
-        root["classes"] += self.options.get("class", [])
         if "intro-text" in self.options:
-            root += self.paragraph("intro-text", self.options["intro-text"])
+            text = self.options["intro-text"]
+            intro = nodes.paragraph(text, text, classes=["intro-text"])
+            self.set_source_info(intro)
+            root += intro
         root += self.logo()
         root += self.main_content()
         self.add_name(root)
@@ -111,56 +113,40 @@ class StarWarsIntro(SphinxDirective):
         text = self.options.get("logo", "")
         if "logo-image" in self.options:
             # A regular image node, so Sphinx resolves and copies the file.
-            image = nodes.image(uri=self.options["logo-image"], alt=text)
-            self.set_source_info(image)
-            logo = self.div("main-logo", inset="0 19%", **LOGO_STYLES)
-            logo += image
+            content = nodes.image(uri=self.options["logo-image"], alt=text)
+            style = f"inset: 0 19%; {LOGO_STYLE}"
         elif text:
-            size = logo_font_size(text)
-            logo = self.div("main-logo", inset="0", font_size=size, **LOGO_STYLES)
-            logo += self.paragraph("logo-text", text)
+            content = nodes.paragraph(text, text)
+            style = f"inset: 0; font-size: {logo_font_size(text)}; {LOGO_STYLE}"
         else:
             return []
-        return [logo]
+        self.set_source_info(content)
+        return [star_wars_intro("", content, classes=["main-logo"], style=style)]
 
     def main_content(self) -> nodes.Element:
         """Build the scrolling part: the heading and the body."""
-        title = self.div(
-            "title-content", animation_duration=self.options.get("duration")
-        )
-        header = [self.options[k] for k in ("episode", "subtitle") if k in self.options]
-        if header:
-            title += self.paragraph("content-header", *header)
-        body = self.div("content-body")
+        title = star_wars_intro(classes=["title-content"])
+        if "duration" in self.options:
+            title["style"] = f"animation-duration: {self.options['duration']}"
+        lines = [self.options[k] for k in ("episode", "subtitle") if k in self.options]
+        if lines:
+            title += self.header(lines)
+        body = star_wars_intro(classes=["content-body"])
         self.state.nested_parse(self.content, self.content_offset, body)
         title += body
-        main = self.div("main-content", text_align=self.options.get("align"))
-        main += title
+        main = star_wars_intro("", title, classes=["main-content"])
+        if "align" in self.options:
+            main["style"] = f"text-align: {self.options['align']}"
         return main
 
-    def div(self, class_name: str, **styles: str | None) -> star_wars_intro:
-        """Build a ``<div>`` with an inline style for each value that is given."""
-        node = star_wars_intro(classes=[class_name])
-        self.set_source_info(node)
-        style = "; ".join(
-            f"{name.replace('_', '-')}: {value}"
-            for name, value in styles.items()
-            if value
-        )
-        if style:
-            node["style"] = style
-        return node
-
-    def paragraph(self, class_name: str, *lines: str) -> nodes.paragraph:
-        """Build a paragraph with a line break between the lines."""
-        node = nodes.paragraph("\n".join(lines), classes=[class_name])
-        self.set_source_info(node)
-        for i, line in enumerate(lines):
-            if i:
-                node += nodes.raw("", "<br />", format="html")
-                node += nodes.Text("\n")
-            node += nodes.Text(line)
-        return node
+    def header(self, lines: list[str]) -> nodes.line_block:
+        """Build the heading, which keeps its lines in every output format."""
+        block = nodes.line_block(classes=["content-header"])
+        for text in lines:
+            line = nodes.line(text, text)
+            self.set_source_info(line)
+            block += line
+        return block
 
 
 def is_revealjs(builder: Any) -> bool:
