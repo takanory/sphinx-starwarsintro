@@ -6,7 +6,8 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX
+:logo: SPHINX STAR WARS INTRO
+:logo-image: images/logo.svg
 :episode: Episode IV
 :subtitle: A New Release
 :duration: 60

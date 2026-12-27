@@ -70,5 +70,10 @@ Open `docs/_build/html/index.html` to see the result.
 [Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro) and is
 also under the MIT License.
 
+The MIT License does not cover the logo, `docs/images/logo.svg`. Its lettering is
+converted from the freeware font
+[Star Jedi](https://www.dafont.com/star-jedi.font) by Boba Fonts, and "STAR WARS"
+reproduces the Star Wars logo, which belongs to its owner.
+
 This is an unofficial fan project. It is not affiliated with or endorsed by
 Lucasfilm or Disney. Star Wars is a trademark of Lucasfilm Ltd.

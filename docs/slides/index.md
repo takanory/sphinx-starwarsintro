@@ -8,7 +8,7 @@
 
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX DOCS
+:logo: SPHINX STAR WARS INTRO
 :logo-image: ../images/logo.svg
 :episode: Episode IV
 :subtitle: A New Release

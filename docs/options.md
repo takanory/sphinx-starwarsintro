@@ -95,7 +95,7 @@ it is relative to the document, or to the source directory if it starts with
 
 ````markdown
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 
 It is a period of documentation.
@@ -108,7 +108,7 @@ It is a period of documentation.
 
 ```rst
 .. star-wars-intro::
-   :logo: SPHINX DOCS
+   :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
 
    It is a period of documentation.

@@ -6,7 +6,7 @@ og:description: A Star Wars-style opening crawl in a Sphinx HTML document, with 
 
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX DOCS
+:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
 :subtitle: A New Release
@@ -30,7 +30,7 @@ Reload the page to play the crawl again. It is written like this:
 ````markdown
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX DOCS
+:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
 :subtitle: A New Release
@@ -51,7 +51,7 @@ to the ultimate extension.
 ```rst
 .. star-wars-intro::
    :intro-text: A long time ago in a galaxy far, far away....
-   :logo: SPHINX DOCS
+   :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
    :episode: Episode IV
    :subtitle: A New Release
