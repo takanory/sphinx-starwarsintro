@@ -38,87 +38,42 @@ Then use the `star-wars-intro` directive:
    :episode: Episode IV
    :subtitle: A New Release
 
-   It is a period of **documentation**. Rebel writers, striking
+   It is a period of documentation. Rebel writers, striking
    from a hidden repository, have won their first victory.
 ```
 
-The body is required and is parsed as normal reStructuredText.
-
-### Options
-
-All options can be omitted.
-
-| Option | Description | Default |
-| --- | --- | --- |
-| `:intro-text:` | Blue text shown first | not shown |
-| `:logo:` | Logo text, or the alternative text when `:logo-image:` is set | not shown |
-| `:logo-image:` | Path to a logo image, resolved like the `image` directive | not shown |
-| `:episode:` | First line of the heading | not shown |
-| `:subtitle:` | Second line of the heading | not shown |
-| `:duration:` | Whole seconds the text takes to scroll; smaller is faster | `120` (`100` on screens up to 720px wide) |
-| `:height:` | Height with a unit, such as `480px` | `480px`, or `700px` in slides |
-| `:align:` | `left`, `center` or `justify` | `justify` |
-| `:class:` | Additional CSS classes | none |
-| `:name:` | Reference name | none |
-
-### Slides
-
-The crawl may start before its slide is shown, because Reveal.js prepares nearby
-slides in advance. To show it without the section title, put it after a `revealjs-break`:
-
-```rst
-Opening
--------
-
-.. revealjs-break::
-   :notitle:
-
-.. star-wars-intro::
-   :episode: Episode IV
-   :subtitle: A New Release
-
-   It is a period of documentation.
-```
-
-If you keep the section title, the bottom of the crawl is cut off at the default
-height. Set `:height: 580px` to fit both on the slide. Set `:height:` as well if
-you changed the slide height in `revealjs_script_conf`.
-
-### Configuration
-
-| Name | Description |
-| --- | --- |
-| `starwarsintro_css_url` | URL of `starwarsintro.css`. The default is version 1.1.0 on jsDelivr. |
-
-To work offline, put `starwarsintro.css` and its `img/stars-bg.jpg` in a static
-directory (`html_static_path`, or `revealjs_static_path` for slides), keeping
-their relative paths, and set the path inside that directory:
-
-```python
-starwarsintro_css_url = "starwarsintro.css"
-```
-
-## Notes
-
-- In HTML documents the crawl starts when the page is loaded, so place it near
-  the top of the page.
-- LaTeX, text, man, Texinfo and EPUB output contains the text without the
-  effect.
+See [the documentation](docs/index.md) for all options, Markdown, slides and
+configuration.
 
 ## Development
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -e '.[test]'
-.venv/bin/pytest
-.venv/bin/sphinx-build -b revealjs example example/_build/revealjs
+source .venv/bin/activate
+pip install -e '.[docs,test]'
+pytest
 ```
+
+Build the documentation, then the example slides that it embeds:
+
+```bash
+cd docs
+make html
+make revealjs
+```
+
+Open `docs/_build/html/index.html` to see the result.
 
 ## License
 
 [MIT](LICENSE). starwarsintro.css is made by
 [Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro) and is
 also under the MIT License.
+
+The MIT License does not cover the logo, `docs/images/logo.svg`. Its lettering is
+converted from the freeware font
+[Star Jedi](https://www.dafont.com/star-jedi.font) by Boba Fonts, and "STAR WARS"
+reproduces the Star Wars logo, which belongs to its owner.
 
 This is an unofficial fan project. It is not affiliated with or endorsed by
 Lucasfilm or Disney. Star Wars is a trademark of Lucasfilm Ltd.

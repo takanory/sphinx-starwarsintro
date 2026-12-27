@@ -20,6 +20,14 @@ requires-python = ">=3.11"
 dependencies = ["Sphinx>=8"]
 
 [project.optional-dependencies]
+docs = [
+  "furo",
+  "myst-parser",
+  "sphinx-copybutton",
+  "sphinx-design",
+  "sphinx-revealjs>=3",
+  "sphinxext-opengraph",
+]
 test = ["pytest", "sphinx-revealjs>=3"]
 
 [project.urls]
