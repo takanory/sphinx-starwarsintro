@@ -57,20 +57,17 @@ def test_html_output(build, builder):
     app = build(FULL, builder)
     html = (app.outdir / "index.html").read_text()
     root = re.search(r'<div class="([^"]*star-wars-intro[^"]*)"[^>]*>', html)
-    assert {"star-wars-intro", "swi-align-left", "extra"} <= set(root[1].split())
+    assert {"star-wars-intro", "extra"} <= set(root[1].split())
     assert 'id="opening"' in root[0]
     assert "height: 75vh" in root[0]
     assert '<p class="intro-text">A long time ago</p>' in html
     assert re.search(r'main-logo">\s*<img alt="SPHINX" src="[^"]*logo.png"', html)
-    assert "<span>Episode IV</span>\n<span>A &lt;New&gt; Release</span>" in html
+    assert "Episode IV<br />\nA &lt;New&gt; Release</p>" in html
     assert "animation-duration: 60s" in html
+    assert "text-align: left" in html
     assert "<strong>documentation</strong>" in html
     assert (app.outdir / "_images" / "logo.png").exists()
-    assert (app.outdir / "_static" / swi.CSS_FILE).exists()
-    # The adjustments must come after the stylesheet they adjust.
     assert html.count(swi.DEFAULT_CSS_URL) == 1
-    assert html.count(swi.CSS_FILE) == 1
-    assert html.index(swi.DEFAULT_CSS_URL) < html.index(swi.CSS_FILE)
     assert app.warning.getvalue() == ""
 
 
@@ -82,8 +79,7 @@ def test_css_only_on_pages_with_a_crawl(build, builder):
 
 def test_minimal(build):
     html = (build(MINIMAL).outdir / "index.html").read_text()
-    assert "swi-no-intro" in html and "swi-no-logo" in html
-    for absent in ("intro-text", "main-logo", "content-header", "animation-duration"):
+    for absent in ("intro-text", "main-logo", "content-header", "animation-duration", "text-align"):
         assert absent not in html
 
 
