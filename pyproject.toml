@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sphinx-starwarsintro"
+version = "0.1.0"
+description = "Star Wars-style opening crawl for Sphinx documents and sphinx-revealjs slides"
+requires-python = ">=3.9"
+dependencies = ["Sphinx>=7"]
+
+[project.optional-dependencies]
+test = ["pytest", "sphinx-revealjs>=3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sphinx_starwarsintro"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,106 @@
+/* Adjustments on top of starwarsintro.css for Sphinx and Reveal.js. */
+
+/* starwarsintro.css fixes the page itself to the viewport height. Undo that. */
+html:not(.reveal-full-page),
+html:not(.reveal-full-page) body {
+  height: auto;
+  min-height: 0;
+}
+
+/* Sizes follow the width of the crawl (cqw), not of the window. */
+div.star-wars-intro {
+  container-type: inline-size;
+  height: 480px;
+}
+
+.reveal div.star-wars-intro {
+  height: var(--slide-height, 700px);
+}
+
+/* Leave room for a slide heading above the crawl. */
+.reveal :is(h1, h2, h3) ~ div.star-wars-intro {
+  height: calc(var(--slide-height, 700px) - 120px);
+}
+
+div.star-wars-intro p.intro-text {
+  font-size: clamp(16px, 3.2cqw, 40px);
+}
+
+div.star-wars-intro .main-logo {
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  margin: 0;
+  font-size: clamp(40px, 15cqw, 200px);
+}
+
+div.star-wars-intro .main-logo p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+div.star-wars-intro .main-logo > img {
+  max-width: 60%;
+  max-height: 70%;
+  margin: 0;
+}
+
+div.star-wars-intro .main-content {
+  left: 1%;
+  font-size: clamp(24px, 8cqw, 80px);
+  transform: perspective(4.375em) rotateX(25deg);
+}
+
+div.star-wars-intro .title-content {
+  width: 100%;
+}
+
+div.star-wars-intro .main-content p {
+  font-size: inherit;
+  line-height: 1.3;
+}
+
+div.star-wars-intro .content-header > span {
+  display: block;
+}
+
+div.star-wars-intro .main-content a {
+  color: inherit;
+}
+
+div.swi-align-left .content-body { text-align: left; }
+div.swi-align-center .content-body { text-align: center; }
+div.swi-align-justify .content-body { text-align: justify; }
+
+/* Do not wait for parts that are not there. */
+div.star-wars-intro.swi-no-intro .main-logo { animation-delay: 0s; }
+div.star-wars-intro.swi-no-intro .title-content { animation-delay: 1.5s; }
+div.star-wars-intro.swi-no-logo .title-content { animation-delay: 2s; }
+div.star-wars-intro.swi-no-intro.swi-no-logo .title-content { animation-delay: 0s; }
+
+/* Reveal.js renders slides in advance: start when the slide is shown. */
+.reveal .slides section:not(.present) .star-wars-intro * {
+  animation: none !important;
+}
+
+/* Show plain, scrollable text to readers who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  div.star-wars-intro { overflow: auto; }
+  div.star-wars-intro * { animation: none !important; }
+  div.star-wars-intro p.intro-text,
+  div.star-wars-intro .main-logo { display: none; }
+  div.star-wars-intro .main-content,
+  div.star-wars-intro .title-content {
+    position: static;
+    width: auto;
+    height: auto;
+    transform: none;
+  }
+  div.star-wars-intro .main-content {
+    padding: 1em;
+    font-size: clamp(16px, 4cqw, 40px);
+  }
+}
