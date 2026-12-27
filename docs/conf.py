@@ -17,6 +17,8 @@ myst_heading_anchors = 3
 
 html_theme = "furo"
 html_title = project
+html_logo = "images/logo.svg"
+html_theme_options = {"sidebar_hide_name": True}  # The logo shows the name.
 
 ogp_site_name = project
 ogp_description_length = 200
