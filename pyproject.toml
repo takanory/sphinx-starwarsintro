@@ -17,7 +17,7 @@ classifiers = [
   "Topic :: Documentation :: Sphinx",
 ]
 requires-python = ">=3.11"
-dependencies = ["Sphinx>=9"]
+dependencies = ["Sphinx>=8"]
 
 [project.optional-dependencies]
 test = ["pytest", "sphinx-revealjs>=3"]
