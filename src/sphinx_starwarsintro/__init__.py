@@ -26,9 +26,21 @@ LOGO_STYLE = (
     "display: flex; align-items: center; justify-content: center; "
     "width: auto; margin: 0"
 )
-# Reveal.js prepares nearby slides in advance, so without this rule the crawl would
-# start before its slide is shown.
-SLIDE_CSS = ".reveal section:not(.present) .star-wars-intro * { animation: none }"
+SLIDE_CSS = """
+/* Start the crawl when its slide is shown. Reveal.js prepares slides in advance. */
+.reveal section:not(.present) .star-wars-intro * { animation: none }
+/* Extend the stars beyond the slide to the whole screen, behind the slide title. */
+.reveal .star-wars-intro { overflow: visible; z-index: -1 }
+.reveal .star-wars-intro::before {
+  content: ""; position: absolute; inset: -200% -100%;
+  background: inherit; background-size: auto;
+}
+.reveal section:has(> .star-wars-intro) { color: #fff; --r-heading-color: #fff }
+/* Let the text enter from the bottom of the screen, not of the slide. */
+.reveal .star-wars-intro .main-content {
+  bottom: calc((100% - var(--viewport-height) / var(--slide-scale)) / 2);
+}
+"""
 
 
 class star_wars_intro(nodes.General, nodes.Element):

@@ -76,7 +76,7 @@ def test_defaults(build, builder, height):
     html = (outdir / "index.html").read_text()
     assert f"height: {height}px" in html
     assert 'href="_static/crawl.css' in html
-    # Only slides wait until they are shown.
+    # Only slides fill the screen and wait until they are shown.
     assert (SLIDE_CSS in html) == (builder == "revealjs")
     for absent in ("intro-text", "main-logo", "content-header"):
         assert absent not in html
