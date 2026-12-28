@@ -1,5 +1,24 @@
 # sphinx-starwarsintro
 
+[![PyPI][pypi-badge]][pypi-link]
+[![Python versions][versions-badge]][pypi-link]
+[![CI][ci-badge]][ci-link]
+[![Documentation status][rtd-badge]][rtd-link]
+[![PyPI - Downloads][downloads-badge]][downloads-link]
+[![License][license-badge]][license-link]
+
+[pypi-badge]: https://img.shields.io/pypi/v/sphinx-starwarsintro.svg
+[pypi-link]: https://pypi.org/project/sphinx-starwarsintro/
+[versions-badge]: https://img.shields.io/pypi/pyversions/sphinx-starwarsintro.svg
+[ci-badge]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml/badge.svg?branch=main
+[ci-link]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml
+[rtd-badge]: https://readthedocs.org/projects/sphinx-starwarsintro/badge/?version=latest
+[rtd-link]: https://sphinx-starwarsintro.readthedocs.io/
+[downloads-badge]: https://img.shields.io/pypi/dm/sphinx-starwarsintro.svg
+[downloads-link]: https://pypistats.org/packages/sphinx-starwarsintro
+[license-badge]: https://img.shields.io/pypi/l/sphinx-starwarsintro.svg
+[license-link]: https://github.com/takanory/sphinx-starwarsintro/blob/main/LICENSE
+
 A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
 documents and [sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)
 slides.
@@ -74,7 +93,7 @@ Open `docs/_build/html/index.html` to see the result.
 
 ## License
 
-[MIT](https://github.com/takanory/sphinx-starwarsintro/blob/main/LICENSE).
+[MIT][license-link].
 starwarsintro.css is made by
 [Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro) and is
 also under the MIT License.
