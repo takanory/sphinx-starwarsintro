@@ -103,17 +103,17 @@ in slides.
 options
 slides-example
 configuration
+changelog
 ```
 
 ## Getting started
 
 ### Install
 
-The extension requires Python 3.11 or later and Sphinx 8 or later. It is not on
-PyPI yet, so install it from GitHub:
+The extension requires Python 3.11 or later and Sphinx 8 or later.
 
 ```{code-block} bash
-pip install git+https://github.com/takanory/sphinx-starwarsintro.git
+pip install sphinx-starwarsintro
 ```
 
 To write in Markdown, also install

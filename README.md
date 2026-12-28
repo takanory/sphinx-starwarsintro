@@ -1,5 +1,24 @@
 # sphinx-starwarsintro
 
+[![PyPI][pypi-badge]][pypi-link]
+[![Python versions][versions-badge]][pypi-link]
+[![CI][ci-badge]][ci-link]
+[![Documentation status][rtd-badge]][rtd-link]
+[![PyPI - Downloads][downloads-badge]][downloads-link]
+[![License][license-badge]][license-link]
+
+[pypi-badge]: https://img.shields.io/pypi/v/sphinx-starwarsintro.svg
+[pypi-link]: https://pypi.org/project/sphinx-starwarsintro/
+[versions-badge]: https://img.shields.io/pypi/pyversions/sphinx-starwarsintro.svg
+[ci-badge]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml/badge.svg?branch=main
+[ci-link]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml
+[rtd-badge]: https://readthedocs.org/projects/sphinx-starwarsintro/badge/?version=latest
+[rtd-link]: https://sphinx-starwarsintro.readthedocs.io/
+[downloads-badge]: https://img.shields.io/pypi/dm/sphinx-starwarsintro.svg
+[downloads-link]: https://pypistats.org/packages/sphinx-starwarsintro
+[license-badge]: https://img.shields.io/pypi/l/sphinx-starwarsintro.svg
+[license-link]: https://github.com/takanory/sphinx-starwarsintro/blob/main/LICENSE
+
 A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
 documents and [sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)
 slides.
@@ -8,32 +27,60 @@ The effect comes from
 [starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/), which is
 loaded from a CDN. No JavaScript is needed.
 
-## Installation
+![The introductory text appears, the logo shrinks into the distance, and the text scrolls away among the stars](https://raw.githubusercontent.com/takanory/sphinx-starwarsintro/main/docs/images/crawl.gif)
 
-The package is not on PyPI yet. Install it from GitHub:
+## Install
+
+The extension requires Python 3.11 or later and Sphinx 8 or later.
 
 ```bash
-pip install git+https://github.com/takanory/sphinx-starwarsintro.git
+pip install sphinx-starwarsintro
 ```
 
-It requires Python 3.11 or later and Sphinx 8 or later.
+To write in Markdown, also install
+[MyST Parser](https://myst-parser.readthedocs.io/). To make slides, also install
+[sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/):
 
-## Usage
+```bash
+pip install myst-parser sphinx-revealjs
+```
 
-Add the extension to `conf.py`:
+## Enable the extension
+
+Add the extensions you use to `conf.py`:
 
 ```python
 extensions = [
-    "sphinx_revealjs",  # only if you make slides
+    "myst_parser",  # only for Markdown
+    "sphinx_revealjs",  # only for slides
     "sphinx_starwarsintro",
 ]
 ```
 
-Then use the `star-wars-intro` directive:
+## Write a crawl
+
+Use the `star-wars-intro` directive.
+
+Markdown:
+
+````markdown
+```{star-wars-intro}
+:logo: SPHINX
+:episode: Episode IV
+:subtitle: A New Extension
+
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
+```
+````
+
+reStructuredText:
 
 ```rst
 .. star-wars-intro::
-   :intro-text: A long time ago in a galaxy far, far away....
    :logo: SPHINX
    :episode: Episode IV
    :subtitle: A New Extension
@@ -46,7 +93,17 @@ Then use the `star-wars-intro` directive:
 ```
 
 See [the documentation](https://sphinx-starwarsintro.readthedocs.io/) for all
-options, Markdown, slides and configuration.
+options, examples of slides, and configuration.
+
+## Build
+
+Build HTML documents or slides with the `Makefile` that `sphinx-quickstart`
+creates:
+
+```bash
+make html
+make revealjs
+```
 
 ## Development
 
@@ -67,9 +124,17 @@ make revealjs
 
 Open `docs/_build/html/index.html` to see the result.
 
+## Release
+
+1. Update `__version__` in `src/sphinx_starwarsintro/__init__.py` and
+   `CHANGELOG.md`, and merge them into `main`.
+2. Publish a GitHub release with the tag `v` + version, such as `v0.1.0`. The
+   release workflow uploads the package to PyPI.
+
 ## License
 
-[MIT](LICENSE). starwarsintro.css is made by
+[MIT][license-link].
+starwarsintro.css is made by
 [Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro) and is
 also under the MIT License.
 
