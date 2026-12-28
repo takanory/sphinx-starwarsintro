@@ -10,6 +10,8 @@ og:description: A Star Wars-style opening crawl in sphinx-revealjs slides, with 
 Click the slides and use the arrow keys to move, or
 <a href="slides/index.html">open them on their own page</a>.
 
+The stars fill the whole screen, whatever its aspect ratio.
+
 ## Without the slide title
 
 To give the whole slide to the crawl, put it after a `revealjs-break` with
@@ -58,8 +60,8 @@ Opening
 
 ## With the slide title
 
-The default height, 700px, is that of the whole slide, so the bottom of the crawl
-is cut off below a title. Set `height` to fit both:
+The default height, 700px, is that of the whole slide, so below a title the crawl
+is too low and its logo is not centered. Set `height` to fit both:
 
 ::::{tab-set}
 :sync-group: markup
