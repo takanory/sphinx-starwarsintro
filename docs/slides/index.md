@@ -20,7 +20,7 @@ These slides are an example of using it with
 :subtitle: A New Extension
 :duration: 60
 
-It is a period of writing. Rebel writers, typing in a
+It is a period of writing. Rebel writers, typing from a
 hidden repository, have published their first page
 against the evil Galactic Empire Web.
 
@@ -52,7 +52,7 @@ galaxy....
 :subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
-Death Sphinx has been published, ...
+Death Sphinx has been deprecated, ...
 ```
 ````
 
@@ -71,7 +71,7 @@ Opening
    :subtitle: The Build Strikes Back
 
    It is a dark time for Rebel writers. Although the
-   Death Sphinx has been published, ...
+   Death Sphinx has been deprecated, ...
 ```
 
 ### Opening
@@ -87,7 +87,7 @@ Opening
 :subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
-Death Sphinx has been published, Imperial troops have
+Death Sphinx has been deprecated, Imperial troops have
 driven the Rebel writers from their hidden repository
 and pursued them across the galaxy.
 
