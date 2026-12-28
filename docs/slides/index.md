@@ -29,8 +29,8 @@ secret code of the Empire's ultimate generator, the
 DEATH SPHINX, a tool with enough power to build an
 entire website.
 
-Pursued by the Empire's sinister deadlines, Maintainer
-Leia races home with her laptop, custodian of the forked
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
 code that can save her people and restore freedom to the
 galaxy....
 ```
@@ -95,7 +95,7 @@ Evading the dreaded Broken Links, a group of
 contributors led by Luke Skywriter has established a new
 secret branch on the remote server of Hoth.
 
-The evil lord Darth Linter, obsessed with finding young
+The evil lord Darth Builder, obsessed with finding young
 Skywriter, has dispatched thousands of error messages
 into the far reaches of the terminal....
 ```
