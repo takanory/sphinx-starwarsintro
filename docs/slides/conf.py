@@ -6,9 +6,9 @@ author = "Takanori Suzuki"
 
 extensions = ["myst_parser", "sphinx_revealjs", "sphinx_starwarsintro"]
 exclude_patterns = ["_build"]
-pygments_style = "monokai"
+pygments_style = "dracula"
 
-revealjs_style_theme = "black"
+revealjs_style_theme = "dracula"
 revealjs_css_files = ["pygments.css"]
 
 
