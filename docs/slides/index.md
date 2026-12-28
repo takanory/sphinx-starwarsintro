@@ -18,7 +18,6 @@ These slides are an example of using it with
 :logo-image: ../images/logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
-:duration: 60
 
 It is a period of writing. Rebel writers, typing from a
 hidden repository, have published their first page
