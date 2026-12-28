@@ -159,8 +159,9 @@ The body is required. It can contain the usual markup, such as several
 paragraphs, emphasis and links. Everything else is set with {doc}`options
 <options>`.
 
-The crawl starts when the page is loaded, not when it is scrolled into view. Put
-it near the top of the page, and use only one on each page.
+In HTML documents, the crawl starts when the page is loaded, not when it is
+scrolled into view. Put it near the top of the page, and use only one on each page.
+In slides, it starts when its slide is shown.
 
 ### Build
 

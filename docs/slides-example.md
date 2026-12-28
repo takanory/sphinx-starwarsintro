@@ -101,5 +101,5 @@ Set `height` as well if you changed the slide height in `revealjs_script_conf`.
 
 ## When the crawl starts
 
-The crawl may start before its slide is shown, because Reveal.js prepares nearby
-slides in advance.
+The crawl starts when its slide is shown. It starts again from the beginning each
+time you return to the slide.
