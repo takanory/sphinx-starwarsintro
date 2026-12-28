@@ -26,6 +26,9 @@ LOGO_STYLE = (
     "display: flex; align-items: center; justify-content: center; "
     "width: auto; margin: 0"
 )
+# Reveal.js prepares nearby slides in advance, so without this rule the crawl would
+# start before its slide is shown.
+SLIDE_CSS = ".reveal section:not(.present) .star-wars-intro * { animation: none }"
 
 
 class star_wars_intro(nodes.General, nodes.Element):
@@ -146,7 +149,7 @@ def add_css(
     context: dict[str, Any],
     doctree: nodes.document | None,
 ) -> None:
-    """Load the stylesheet only on pages that contain a crawl."""
+    """Load the styles only on pages that contain a crawl."""
     if doctree is None or app.builder.name == "epub":
         return
     if not any(doctree.findall(star_wars_intro)):
@@ -158,6 +161,7 @@ def add_css(
         if "://" not in url:
             url = posixpath.join("_static", url)
         context["css_files"].append(url)
+        context["metatags"] += f"<style>{SLIDE_CSS}</style>"
     else:
         app.add_css_file(url, priority=900)
 

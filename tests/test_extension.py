@@ -1,7 +1,7 @@
 import pytest
 from sphinx.testing.util import SphinxTestApp
 
-from sphinx_starwarsintro import DEFAULT_CSS_URL
+from sphinx_starwarsintro import DEFAULT_CSS_URL, SLIDE_CSS
 
 FULL = """\
 Title
@@ -76,6 +76,8 @@ def test_defaults(build, builder, height):
     html = (outdir / "index.html").read_text()
     assert f"height: {height}px" in html
     assert 'href="_static/crawl.css' in html
+    # Only slides wait until they are shown.
+    assert (SLIDE_CSS in html) == (builder == "revealjs")
     for absent in ("intro-text", "main-logo", "content-header"):
         assert absent not in html
 
