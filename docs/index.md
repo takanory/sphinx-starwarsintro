@@ -5,18 +5,23 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 # sphinx-starwarsintro
 
 ```{star-wars-intro}
-:intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
-:subtitle: A New Release
-:duration: 60
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
 
-During the battle, they managed to publish the secret plans
-to the ultimate extension.
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 
 A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
@@ -33,18 +38,23 @@ slides. Reload the page to play the crawl above again.
 
 ````markdown
 ```{star-wars-intro}
-:intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
-:subtitle: A New Release
-:duration: 60
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
 
-During the battle, they managed to publish the secret plans
-to the ultimate extension.
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 ````
 :::
@@ -54,18 +64,23 @@ to the ultimate extension.
 
 ```rst
 .. star-wars-intro::
-   :intro-text: A long time ago in a galaxy far, far away....
-   :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
    :episode: Episode IV
-   :subtitle: A New Release
-   :duration: 60
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
 
-   During the battle, they managed to publish the secret plans
-   to the ultimate extension.
+   During the sprint, Rebel developers managed to fork the
+   secret code of the Empire's ultimate generator, the
+   DEATH SPHINX, a tool with enough power to build an
+   entire website.
+
+   Pursued by the Empire's sinister deadlines, Princess
+   Layer races home with her laptop, custodian of the forked
+   code that can save her people and restore freedom to the
+   galaxy....
 ```
 :::
 ::::
@@ -132,10 +147,13 @@ Use the `star-wars-intro` directive:
 ```{star-wars-intro}
 :logo: SPHINX
 :episode: Episode IV
-:subtitle: A New Release
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
 ```
 ````
 :::
@@ -147,10 +165,13 @@ from a hidden repository, have won their first victory.
 .. star-wars-intro::
    :logo: SPHINX
    :episode: Episode IV
-   :subtitle: A New Release
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
+
+   During the sprint, ...
 ```
 :::
 ::::

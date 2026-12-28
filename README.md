@@ -36,10 +36,13 @@ Then use the `star-wars-intro` directive:
    :intro-text: A long time ago in a galaxy far, far away....
    :logo: SPHINX
    :episode: Episode IV
-   :subtitle: A New Release
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
+
+   During the sprint, ...
 ```
 
 See [the documentation](https://sphinx-starwarsintro.readthedocs.io/) for all

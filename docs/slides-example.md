@@ -31,10 +31,15 @@ To give the whole slide to the crawl, put it after a `revealjs-break` with
 ```
 
 ```{star-wars-intro}
-:episode: Episode IV
-:subtitle: A New Release
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
-It is a period of documentation.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, ...
 ```
 ````
 :::
@@ -50,10 +55,15 @@ Opening
    :notitle:
 
 .. star-wars-intro::
-   :episode: Episode IV
-   :subtitle: A New Release
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
 
-   It is a period of documentation.
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been deprecated, Imperial troops have
+   driven the Rebel writers from their hidden repository
+   and pursued them across the galaxy.
+
+   Evading the dreaded Broken Links, ...
 ```
 :::
 ::::
@@ -74,10 +84,14 @@ is too low and its logo is not centered. Set `height` to fit both:
 
 ```{star-wars-intro}
 :height: 580px
-:episode: Episode V
-:subtitle: The Build Strikes Back
+:episode: Episode VI
+:subtitle: Return of the Docs
 
-It is a dark time for the documentation.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know ...
 ```
 ````
 :::
@@ -91,10 +105,14 @@ With a title
 
 .. star-wars-intro::
    :height: 580px
-   :episode: Episode V
-   :subtitle: The Build Strikes Back
+   :episode: Episode VI
+   :subtitle: Return of the Docs
 
-   It is a dark time for the documentation.
+   Luke Skywriter has returned to his home repository of
+   Tatooine in an attempt to rescue his friend Font Solo
+   from the clutches of the vile gangster Javadoc the Hutt.
+
+   Little does Luke know ...
 ```
 :::
 ::::
