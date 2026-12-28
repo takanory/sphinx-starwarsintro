@@ -27,7 +27,7 @@ During the battle, they managed to publish the secret plans
 to the ultimate extension.
 ```
 
-## Basic usage (without title)
+## Basic usage<br>(without title)
 
 ### Markdown
 

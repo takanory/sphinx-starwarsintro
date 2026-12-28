@@ -1,0 +1,10 @@
+@import url("https://fonts.cdnfonts.com/css/distant-galaxy");
+
+:root {
+  --r-heading-font: "Distant Galaxy", sans-serif;
+  /* The font has no bold, and its capitals overlap. */
+  --r-heading-font-weight: normal;
+  --r-heading-text-transform: none;
+  /* Keep the title on one line. */
+  --r-heading1-size: 1.8em;
+}
