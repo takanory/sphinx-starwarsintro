@@ -144,7 +144,7 @@ Final episode
 
 Luke Docwriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile Merge Conflict.
+from the clutches of the vile gangster Javadoc the Hutt.
 
 Little does Luke know that the GALACTIC EMPIRE WEB has
 secretly begun development on a new generator even more
