@@ -27,30 +27,58 @@ The effect comes from
 [starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/), which is
 loaded from a CDN. No JavaScript is needed.
 
-## Installation
+## Install
+
+The extension requires Python 3.11 or later and Sphinx 8 or later.
 
 ```bash
 pip install sphinx-starwarsintro
 ```
 
-It requires Python 3.11 or later and Sphinx 8 or later.
+To write in Markdown, also install
+[MyST Parser](https://myst-parser.readthedocs.io/). To make slides, also install
+[sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/):
 
-## Usage
+```bash
+pip install myst-parser sphinx-revealjs
+```
 
-Add the extension to `conf.py`:
+## Enable the extension
+
+Add the extensions you use to `conf.py`:
 
 ```python
 extensions = [
-    "sphinx_revealjs",  # only if you make slides
+    "myst_parser",  # only for Markdown
+    "sphinx_revealjs",  # only for slides
     "sphinx_starwarsintro",
 ]
 ```
 
-Then use the `star-wars-intro` directive:
+## Write a crawl
+
+Use the `star-wars-intro` directive.
+
+Markdown:
+
+````markdown
+```{star-wars-intro}
+:logo: SPHINX
+:episode: Episode IV
+:subtitle: A New Extension
+
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
+```
+````
+
+reStructuredText:
 
 ```rst
 .. star-wars-intro::
-   :intro-text: A long time ago in a galaxy far, far away....
    :logo: SPHINX
    :episode: Episode IV
    :subtitle: A New Extension
@@ -63,7 +91,17 @@ Then use the `star-wars-intro` directive:
 ```
 
 See [the documentation](https://sphinx-starwarsintro.readthedocs.io/) for all
-options, Markdown, slides and configuration.
+options, examples of slides, and configuration.
+
+## Build
+
+Build HTML documents or slides with the `Makefile` that `sphinx-quickstart`
+creates:
+
+```bash
+make html
+make revealjs
+```
 
 ## Development
 
