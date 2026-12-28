@@ -25,8 +25,9 @@ hidden repository, have published their first page
 against the evil Galactic Empire Web.
 
 During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, SPHINX,
-a tool with enough power to build an entire website.
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
 
 Pursued by the Empire's sinister deadlines, Maintainer
 Leia races home with her laptop, custodian of the forked
@@ -50,8 +51,8 @@ galaxy....
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although SPHINX
-has been published, ...
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been published, ...
 ```
 ````
 
@@ -69,8 +70,8 @@ Opening
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for Rebel writers. Although SPHINX
-   has been published, ...
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been published, ...
 ```
 
 ### Opening
@@ -85,17 +86,17 @@ Opening
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although SPHINX
-has been published, Imperial troops have driven the
-Rebel writers from their hidden repository and pursued
-them across the galaxy.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been published, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
 
 Evading the dreaded Broken Links, a group of
-contributors led by Luke Docwriter has established a new
+contributors led by Luke Skywriter has established a new
 secret branch on the remote server of Hoth.
 
 The evil lord Darth Linter, obsessed with finding young
-Docwriter, has dispatched thousands of error messages
+Skywriter, has dispatched thousands of error messages
 into the far reaches of the terminal....
 ```
 
@@ -112,7 +113,7 @@ into the far reaches of the terminal....
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Docwriter has returned to his home repository of
+Luke Skywriter has returned to his home repository of
 Tatooine ...
 ```
 ````
@@ -129,7 +130,7 @@ Final episode
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   Luke Docwriter has returned to his home repository of
+   Luke Skywriter has returned to his home repository of
    Tatooine ...
 ```
 
@@ -142,17 +143,17 @@ Final episode
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Docwriter has returned to his home repository of
+Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
 from the clutches of the vile gangster Javadoc the Hutt.
 
 Little does Luke know that the GALACTIC EMPIRE WEB has
 secretly begun development on a new generator even more
-powerful than the first dreaded SPHINX.
+powerful than the first dreaded Death Sphinx.
 
 When completed, this ultimate generator will spell
 certain doom for the small band of Rebel writers
-struggling to restore freedom to the docs....
+struggling to restore freedom to the galaxy....
 ```
 
 ## Learn more
