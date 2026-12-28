@@ -123,7 +123,7 @@ def pass_through(self: Any, node: star_wars_intro) -> None:
 
 def add_static_path(app: Sphinx) -> None:
     """Have the stylesheet copied. sphinx-revealjs also uses this setting."""
-    if app.builder.format == "html" and app.builder.name != "epub":
+    if app.builder.name != "epub":
         app.config.html_static_path.append(str(Path(__file__).parent / "static"))
 
 

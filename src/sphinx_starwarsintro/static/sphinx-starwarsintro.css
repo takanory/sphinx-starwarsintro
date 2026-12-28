@@ -6,29 +6,29 @@
   container-type: inline-size;
 }
 
-/* Center the text as a whole and size it by the width of the crawl, so
-   "A long time ago in a galaxy far," fits on a line. */
-.star-wars-intro p.intro-text {
-  position: absolute;
-  inset: 0 14.5%;
+/* Center the introductory text and the logo in the crawl. starwarsintro.css places
+   them by the surrounding text and the window, so they are off in slides and
+   narrow pages. */
+.star-wars-intro p.intro-text,
+.star-wars-intro .main-logo {
   display: flex;
   align-items: center;
   justify-content: center;
-  max-width: none;
   margin: 0;
+}
+
+/* Size the text by the width of the crawl, so "A long time ago in a galaxy far,"
+   fits on a line. */
+.star-wars-intro p.intro-text {
+  position: absolute;
+  inset: 0 14.5%;
   font-size: 5cqw;
   text-align: left;
 }
 
-/* Center the logo in the crawl. starwarsintro.css sizes and places it by the
-   surrounding text and the window, so it overflows in slides and narrow pages. */
 .star-wars-intro .main-logo {
   inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: auto;
-  margin: 0;
 }
 
 .star-wars-intro .main-logo > img {
