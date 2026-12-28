@@ -17,6 +17,9 @@ myst_heading_anchors = 3
 
 html_theme = "furo"
 html_title = project
+html_static_path = ["_static"]
+html_css_files = ["demo.css"]
+html_js_files = ["demo.js"]
 html_logo = "images/logo.svg"
 html_theme_options = {"sidebar_hide_name": True}  # The logo shows the name.
 
