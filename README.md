@@ -10,10 +10,8 @@ loaded from a CDN. No JavaScript is needed.
 
 ## Installation
 
-The package is not on PyPI yet. Install it from GitHub:
-
 ```bash
-pip install git+https://github.com/takanory/sphinx-starwarsintro.git
+pip install sphinx-starwarsintro
 ```
 
 It requires Python 3.11 or later and Sphinx 8 or later.
@@ -67,9 +65,17 @@ make revealjs
 
 Open `docs/_build/html/index.html` to see the result.
 
+## Release
+
+1. Update `__version__` in `src/sphinx_starwarsintro/__init__.py` and
+   `CHANGELOG.md`, and merge them into `main`.
+2. Publish a GitHub release with the tag `v` + version, such as `v0.1.0`. The
+   release workflow uploads the package to PyPI.
+
 ## License
 
-[MIT](LICENSE). starwarsintro.css is made by
+[MIT](https://github.com/takanory/sphinx-starwarsintro/blob/main/LICENSE).
+starwarsintro.css is made by
 [Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro) and is
 also under the MIT License.
 

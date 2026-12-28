@@ -34,9 +34,14 @@ test = ["pytest", "sphinx-revealjs>=3"]
 Documentation = "https://sphinx-starwarsintro.readthedocs.io/"
 Repository = "https://github.com/takanory/sphinx-starwarsintro"
 Issues = "https://github.com/takanory/sphinx-starwarsintro/issues"
+Changelog = "https://github.com/takanory/sphinx-starwarsintro/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "src/sphinx_starwarsintro/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+# Leave out the documentation, whose logo is not under the MIT License.
+only-include = ["src", "tests", "CHANGELOG.md"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/sphinx_starwarsintro"]
