@@ -27,6 +27,8 @@ The effect comes from
 [starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/), which is
 loaded from a CDN. No JavaScript is needed.
 
+![The introductory text appears, the logo shrinks into the distance, and the text scrolls away among the stars](https://raw.githubusercontent.com/takanory/sphinx-starwarsintro/main/docs/images/crawl.gif)
+
 ## Install
 
 The extension requires Python 3.11 or later and Sphinx 8 or later.
