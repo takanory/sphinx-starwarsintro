@@ -6,4 +6,7 @@ exclude_patterns = ["_build"]
 
 revealjs_style_theme = "black"
 revealjs_static_path = ["_static"]
-revealjs_css_files = ["slides.css"]
+revealjs_css_files = ["revealjs/plugin/highlight/monokai.css", "slides.css"]
+revealjs_script_plugins = [
+    {"name": "RevealHighlight", "src": "revealjs/plugin/highlight/highlight.js"},
+]
