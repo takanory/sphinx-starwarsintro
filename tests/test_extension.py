@@ -79,7 +79,7 @@ def test_defaults(build, builder, height):
     # Only slides fill the screen and wait until they are shown.
     assert (SLIDE_CSS in html) == (builder == "revealjs")
     for absent in ("intro-text", "main-logo", "content-header"):
-        assert absent not in html
+        assert f'class="{absent}' not in html
 
 
 def test_long_text_logo_is_smaller(build):

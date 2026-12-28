@@ -26,6 +26,16 @@ LOGO_STYLE = (
     "display: flex; align-items: center; justify-content: center; "
     "width: auto; margin: 0"
 )
+# Center the introductory text in the crawl and size it by the width, so "A long
+# time ago in a galaxy far," fits on a line. starwarsintro.css doubles the size.
+INTRO_STYLE = (
+    "position: absolute; inset: 0 14.5%; font-size: 2.5cqw; "
+    "display: flex; align-items: center; justify-content: center"
+)
+# starwarsintro.css centers the lines. A style attribute cannot be set on the <p>.
+INTRO_CSS = ".star-wars-intro > div > p.intro-text { text-align: left }"
+# Leave a blank line between the heading and the body.
+BODY_STYLE = "margin-top: 1lh"
 SLIDE_CSS = """
 /* Start the crawl when its slide is shown. Reveal.js prepares slides in advance. */
 .reveal section:not(.present) .star-wars-intro * { animation: none }
@@ -76,7 +86,7 @@ class StarWarsIntro(SphinxDirective):
             text = self.options["intro-text"]
             intro = nodes.paragraph(text, text, classes=["intro-text"])
             self.set_source_info(intro)
-            root += intro
+            root += star_wars_intro("", intro, style=INTRO_STYLE)
         root += self.logo()
         root += self.main_content()
         self.add_name(root)
@@ -108,6 +118,8 @@ class StarWarsIntro(SphinxDirective):
         if lines:
             title += self.header(lines)
         body = star_wars_intro(classes=["content-body"])
+        if lines:
+            body["style"] = BODY_STYLE
         self.state.nested_parse(self.content, self.content_offset, body)
         title += body
         main = star_wars_intro("", title, classes=["main-content"])
@@ -166,6 +178,7 @@ def add_css(
         return
     if not any(doctree.findall(star_wars_intro)):
         return
+    context["metatags"] += f"<style>{INTRO_CSS}</style>"
     url = app.config.starwarsintro_css_url
     if is_revealjs(app.builder):
         # sphinx-revealjs copies the stylesheet list before Sphinx resets it for
