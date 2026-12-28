@@ -17,14 +17,22 @@ These slides are an example of using it with
 :logo: SPHINX STAR WARS INTRO
 :logo-image: ../images/logo.svg
 :episode: Episode IV
-:subtitle: A New Release
+:subtitle: A New Extension
 :duration: 60
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
 
-During the battle, they managed to publish the secret plans
-to the ultimate extension.
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 
 ## Basic usage<br>(without title)
@@ -43,8 +51,8 @@ to the ultimate extension.
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for the documentation. The build has
-failed, ...
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, ...
 ```
 ````
 
@@ -62,8 +70,8 @@ Opening
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for the documentation. The build has
-   failed, ...
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been deprecated, ...
 ```
 
 ### Opening
@@ -78,16 +86,18 @@ Opening
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for the documentation. The build has
-failed, and countless warnings have driven the writers
-from their hidden repository.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
 
-Led by a young maintainer, a small group of contributors
-has set up a new branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
 
-Determined to find them, the broken links have sent
-thousands of error messages into the far reaches of
-the terminal....
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 
 ## Usage with title
@@ -103,8 +113,8 @@ the terminal....
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-The writers have returned to their repository, on a
-mission ...
+Luke Skywriter has returned to his home repository of
+Tatooine ...
 ```
 ````
 
@@ -120,8 +130,8 @@ Final episode
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   The writers have returned to their repository, on a
-   mission ...
+   Luke Skywriter has returned to his home repository of
+   Tatooine ...
 ```
 
 ### Final episode
@@ -133,16 +143,17 @@ Final episode
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-The writers have returned to their repository, on a
-mission to rescue the pages that were lost in the
-great migration.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
 
-Little do they know that a new and even larger table
-of contents is under construction. When completed, it
-will bring order to every document in the galaxy.
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
 
-Only one task remains before the final release: to
-fix the last warning and build the docs once more....
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 
 ## Learn more
