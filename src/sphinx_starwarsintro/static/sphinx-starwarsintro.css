@@ -1,0 +1,73 @@
+/* Adjustments to starwarsintro.css for Sphinx pages and sphinx-revealjs slides. */
+
+.star-wars-intro {
+  height: 480px;
+  /* Make cqw units relative to the width of the crawl. */
+  container-type: inline-size;
+}
+
+/* Center the introductory text and the logo in the crawl. starwarsintro.css places
+   them by the surrounding text and the window, so they are off in slides and
+   narrow pages. */
+.star-wars-intro p.intro-text,
+.star-wars-intro .main-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Size the text by the width of the crawl, so "A long time ago in a galaxy far,"
+   fits on a line. */
+.star-wars-intro p.intro-text {
+  position: absolute;
+  inset: 0 14.5%;
+  font-size: 5cqw;
+  text-align: left;
+}
+
+.star-wars-intro .main-logo {
+  inset: 0;
+  width: auto;
+}
+
+.star-wars-intro .main-logo > img {
+  max-width: 62%;
+}
+
+/* Leave a blank line between the heading and the body. */
+.star-wars-intro .content-header + .content-body {
+  margin-top: 1lh;
+}
+
+/* Slides */
+
+.reveal .star-wars-intro {
+  height: 700px; /* The default slide height of sphinx-revealjs. */
+  /* Extend the stars beyond the slide to the whole screen, behind the slide title. */
+  overflow: visible;
+  z-index: -1;
+}
+
+.reveal .star-wars-intro::before {
+  content: "";
+  position: absolute;
+  inset: -200% -100%;
+  background: inherit;
+  background-size: auto;
+}
+
+.reveal section:has(> .star-wars-intro) {
+  color: #fff;
+  --r-heading-color: #fff;
+}
+
+/* Let the text enter from the bottom of the screen, not of the slide. */
+.reveal .star-wars-intro .main-content {
+  bottom: calc((100% - var(--viewport-height) / var(--slide-scale)) / 2);
+}
+
+/* Start the crawl when its slide is shown. Reveal.js prepares slides in advance. */
+.reveal section:not(.present) .star-wars-intro * {
+  animation: none;
+}

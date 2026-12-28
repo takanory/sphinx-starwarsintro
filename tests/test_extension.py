@@ -1,7 +1,7 @@
 import pytest
 from sphinx.testing.util import SphinxTestApp
 
-from sphinx_starwarsintro import DEFAULT_CSS_URL, SLIDE_CSS
+from sphinx_starwarsintro import CSS_FILE, DEFAULT_CSS_URL
 
 FULL = """\
 Title
@@ -66,20 +66,22 @@ def test_all_options(build, builder):
     ):
         assert expected in html
     assert (outdir / "_images/logo.png").exists()
-    # Pages without a crawl do not load the stylesheet.
-    assert DEFAULT_CSS_URL not in (outdir / "plain.html").read_text()
+    # Pages without a crawl do not load the stylesheets.
+    plain = (outdir / "plain.html").read_text()
+    assert DEFAULT_CSS_URL not in plain
+    assert CSS_FILE not in plain
 
 
-@pytest.mark.parametrize(("builder", "height"), [("html", 480), ("revealjs", 700)])
-def test_defaults(build, builder, height):
+@pytest.mark.parametrize("builder", ["html", "revealjs"])
+def test_defaults(build, builder):
     outdir = build(MINIMAL, builder, starwarsintro_css_url="crawl.css")
     html = (outdir / "index.html").read_text()
-    assert f"height: {height}px" in html
-    assert 'href="_static/crawl.css' in html
-    # Only slides fill the screen and wait until they are shown.
-    assert (SLIDE_CSS in html) == (builder == "revealjs")
+    # The stylesheet of the extension overrides the one before it.
+    first = html.index('href="_static/crawl.css')
+    assert first < html.index(f'href="_static/{CSS_FILE}')
+    assert (outdir / "_static" / CSS_FILE).exists()
     for absent in ("intro-text", "main-logo", "content-header"):
-        assert f'class="{absent}' not in html
+        assert absent not in html
 
 
 def test_long_text_logo_is_smaller(build):
