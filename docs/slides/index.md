@@ -143,8 +143,8 @@ Final episode
 :subtitle: Return of the Docs
 
 Luke Docwriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Han
-Solo-Page from the clutches of the vile Merge Conflict.
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile Merge Conflict.
 
 Little does Luke know that the GALACTIC EMPIRE WEB has
 secretly begun development on a new generator even more
