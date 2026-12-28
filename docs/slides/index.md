@@ -1,6 +1,9 @@
-# sphinx-starwarsintro
+# Star Wars Intro
 
-## Opening
+**sphinx-starwarsintro** shows a Star Wars-style opening crawl in your slides.
+
+These slides are an example of using it with
+<a href="https://sphinx-revealjs.readthedocs.io/" target="_blank">sphinx-revealjs</a>.
 
 ```{revealjs-break}
 :notitle:
@@ -21,14 +24,106 @@ During the battle, they managed to publish the secret plans
 to the ultimate extension.
 ```
 
-## With a title
+## Without the title
+
+In Markdown:
+
+````markdown
+## Opening
+
+```{revealjs-break}
+:notitle:
+```
+
+```{star-wars-intro}
+:episode: Episode V
+:subtitle: The Build Strikes Back
+
+It is a dark time for the documentation.
+```
+````
+
+## Without the title
+
+In reStructuredText:
+
+```rst
+Opening
+-------
+
+.. revealjs-break::
+   :notitle:
+
+.. star-wars-intro::
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
+
+   It is a dark time for the documentation.
+```
+
+## Opening
+
+```{revealjs-break}
+:notitle:
+```
+
+```{star-wars-intro}
+:episode: Episode V
+:subtitle: The Build Strikes Back
+
+It is a dark time for the documentation.
+```
+
+## With the title
+
+In Markdown:
+
+````markdown
+## Final episode
 
 ```{star-wars-intro}
 :height: 580px
-:episode: Episode V
-:subtitle: The Build Strikes Back
-:duration: 60
+:episode: Episode VI
+:subtitle: Return of the Docs
 
-It is a dark time for the documentation. Warnings have driven
-the writers from their hidden repository.
+The writers have returned to their repository.
 ```
+````
+
+## With the title
+
+In reStructuredText:
+
+```rst
+Final episode
+-------------
+
+.. star-wars-intro::
+   :height: 580px
+   :episode: Episode VI
+   :subtitle: Return of the Docs
+
+   The writers have returned to their repository.
+```
+
+## Final episode
+
+```{star-wars-intro}
+:height: 580px
+:episode: Episode VI
+:subtitle: Return of the Docs
+
+The writers have returned to their repository.
+```
+
+## Learn more
+
+See the documentation for all options:
+
+<a href="https://sphinx-starwarsintro.readthedocs.io/" target="_blank">sphinx-starwarsintro.readthedocs.io</a>
+
+## Give it a star ⭐
+
+If you like it, please star it on GitHub:
+
+<a href="https://github.com/takanory/sphinx-starwarsintro" target="_blank">github.com/takanory/sphinx-starwarsintro</a>
