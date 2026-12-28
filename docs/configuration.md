@@ -20,7 +20,7 @@ To avoid the CDN, put the files from
 [the package](https://cdn.jsdelivr.net/npm/@goboldlyforward/starwarsintro@1.1.0/)
 in your static directory, keeping their relative paths:
 
-```text
+```{code-block} text
 _static/
 ├── starwarsintro.css
 └── img/
@@ -29,7 +29,7 @@ _static/
 
 Then set the path inside that directory:
 
-```python
+```{code-block} python
 html_static_path = ["_static"]
 starwarsintro_css_url = "starwarsintro.css"
 ```

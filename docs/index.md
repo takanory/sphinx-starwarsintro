@@ -6,17 +6,23 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
-:subtitle: A New Release
-:duration: 60
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
 
-During the battle, they managed to publish the secret plans
-to the ultimate extension.
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 
 A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
@@ -31,20 +37,26 @@ slides. Reload the page to play the crawl above again.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
-:logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: Episode IV
-:subtitle: A New Release
-:duration: 60
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
 
-During the battle, they managed to publish the secret plans
-to the ultimate extension.
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 ````
 :::
@@ -52,20 +64,26 @@ to the ultimate extension.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :intro-text: A long time ago in a galaxy far, far away....
-   :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
    :episode: Episode IV
-   :subtitle: A New Release
-   :duration: 60
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
 
-   During the battle, they managed to publish the secret plans
-   to the ultimate extension.
+   During the sprint, Rebel developers managed to fork the
+   secret code of the Empire's ultimate generator, the
+   DEATH SPHINX, a tool with enough power to build an
+   entire website.
+
+   Pursued by the Empire's sinister deadlines, Princess
+   Layer races home with her laptop, custodian of the forked
+   code that can save her people and restore freedom to the
+   galaxy....
 ```
 :::
 ::::
@@ -94,7 +112,7 @@ configuration
 The extension requires Python 3.11 or later and Sphinx 8 or later. It is not on
 PyPI yet, so install it from GitHub:
 
-```bash
+```{code-block} bash
 pip install git+https://github.com/takanory/sphinx-starwarsintro.git
 ```
 
@@ -102,7 +120,7 @@ To write in Markdown, also install
 [MyST Parser](https://myst-parser.readthedocs.io/). To make slides, also install
 [sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/):
 
-```bash
+```{code-block} bash
 pip install myst-parser sphinx-revealjs
 ```
 
@@ -110,7 +128,7 @@ pip install myst-parser sphinx-revealjs
 
 Add the extensions you use to `conf.py`:
 
-```python
+```{code-block} python
 extensions = [
     "myst_parser",  # only for Markdown
     "sphinx_revealjs",  # only for slides
@@ -128,14 +146,17 @@ Use the `star-wars-intro` directive:
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX
 :episode: Episode IV
-:subtitle: A New Release
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
 ```
 ````
 :::
@@ -143,14 +164,17 @@ from a hidden repository, have won their first victory.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX
    :episode: Episode IV
-   :subtitle: A New Release
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
+
+   During the sprint, ...
 ```
 :::
 ::::
@@ -168,7 +192,7 @@ In slides, it starts when its slide is shown.
 Build HTML documents or slides with the `Makefile` that `sphinx-quickstart`
 creates:
 
-```bash
+```{code-block} bash
 make html
 make revealjs
 ```

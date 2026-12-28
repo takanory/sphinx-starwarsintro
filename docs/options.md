@@ -31,11 +31,15 @@ beginning.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 
-It is a period of documentation.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
 ```
 ````
 :::
@@ -43,11 +47,15 @@ It is a period of documentation.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :intro-text: A long time ago in a galaxy far, far away....
 
-   It is a period of documentation.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
+
+   During the sprint, ...
 ```
 :::
 ::::
@@ -59,8 +67,19 @@ It is a period of documentation.
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 ::::
 :::::
@@ -77,11 +96,16 @@ are made smaller to fit the width.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX DOCS
 
-It is a period of documentation.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, ...
 ```
 ````
 :::
@@ -89,11 +113,16 @@ It is a period of documentation.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX DOCS
 
-   It is a period of documentation.
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been deprecated, Imperial troops have
+   driven the Rebel writers from their hidden repository
+   and pursued them across the galaxy.
+
+   Evading the dreaded Broken Links, ...
 ```
 :::
 ::::
@@ -105,8 +134,18 @@ It is a period of documentation.
 ```{star-wars-intro}
 :logo: SPHINX DOCS
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 :::::
@@ -121,12 +160,16 @@ it is relative to the document, or to the source directory if it starts with
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 
-It is a period of documentation.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know ...
 ```
 ````
 :::
@@ -134,12 +177,16 @@ It is a period of documentation.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
 
-   It is a period of documentation.
+   Luke Skywriter has returned to his home repository of
+   Tatooine in an attempt to rescue his friend Font Solo
+   from the clutches of the vile gangster Javadoc the Hutt.
+
+   Little does Luke know ...
 ```
 :::
 ::::
@@ -152,8 +199,17 @@ It is a period of documentation.
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
+
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::
@@ -171,13 +227,16 @@ only one of them.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :episode: Episode IV
-:subtitle: A New Release
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, ...
 ```
 ````
 :::
@@ -185,13 +244,16 @@ from a hidden repository, have won their first victory.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :episode: Episode IV
-   :subtitle: A New Release
+   :subtitle: A New Extension
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a period of writing. Rebel writers, typing from a
+   hidden repository, have published their first page
+   against the evil Galactic Empire Web.
+
+   During the sprint, ...
 ```
 :::
 ::::
@@ -204,10 +266,21 @@ Both
 
 ```{star-wars-intro}
 :episode: Episode IV
-:subtitle: A New Release
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 ::::
 
@@ -215,10 +288,21 @@ from a hidden repository, have won their first victory.
 Only `subtitle`
 
 ```{star-wars-intro}
-:subtitle: A New Release
+:subtitle: A New Extension
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a period of writing. Rebel writers, typing from a
+hidden repository, have published their first page
+against the evil Galactic Empire Web.
+
+During the sprint, Rebel developers managed to fork the
+secret code of the Empire's ultimate generator, the
+DEATH SPHINX, a tool with enough power to build an
+entire website.
+
+Pursued by the Empire's sinister deadlines, Princess
+Layer races home with her laptop, custodian of the forked
+code that can save her people and restore freedom to the
+galaxy....
 ```
 ::::
 :::::
@@ -235,12 +319,16 @@ number is faster. The default is 120 seconds, or 100 seconds on screens up to
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :duration: 60
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, ...
 ```
 ````
 :::
@@ -248,12 +336,16 @@ from a hidden repository, have won their first victory.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :duration: 60
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been deprecated, Imperial troops have
+   driven the Rebel writers from their hidden repository
+   and pursued them across the galaxy.
+
+   Evading the dreaded Broken Links, ...
 ```
 :::
 ::::
@@ -269,8 +361,18 @@ Both crawls are shown at the same moment:
 ```{star-wars-intro}
 :duration: 60
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 
@@ -279,8 +381,18 @@ Default
 
 ```{star-wars-intro}
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 :::::
@@ -296,12 +408,15 @@ without a unit has no effect. The width always fills the space available.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :height: 300px
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know ...
 ```
 ````
 :::
@@ -309,12 +424,15 @@ from a hidden repository, have won their first victory.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :height: 300px
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   Luke Skywriter has returned to his home repository of
+   Tatooine in an attempt to rescue his friend Font Solo
+   from the clutches of the vile gangster Javadoc the Hutt.
+
+   Little does Luke know ...
 ```
 :::
 ::::
@@ -328,8 +446,17 @@ from a hidden repository, have won their first victory.
 ```{star-wars-intro}
 :height: 300px
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
+
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 ::::
 
@@ -338,8 +465,17 @@ Default (`480px`)
 
 ```{star-wars-intro}
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
+
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::
@@ -355,14 +491,18 @@ stays centered.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :align: center
-:episode: Episode IV
-:subtitle: A New Release
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, ...
 ```
 ````
 :::
@@ -370,14 +510,18 @@ from a hidden repository, have won their first victory.
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :align: center
-   :episode: Episode IV
-   :subtitle: A New Release
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   It is a dark time for Rebel writers. Although the
+   Death Sphinx has been deprecated, Imperial troops have
+   driven the Rebel writers from their hidden repository
+   and pursued them across the galaxy.
+
+   Evading the dreaded Broken Links, ...
 ```
 :::
 ::::
@@ -390,11 +534,21 @@ from a hidden repository, have won their first victory.
 
 ```{star-wars-intro}
 :align: left
-:episode: Episode IV
-:subtitle: A New Release
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 
@@ -403,11 +557,21 @@ from a hidden repository, have won their first victory.
 
 ```{star-wars-intro}
 :align: center
-:episode: Episode IV
-:subtitle: A New Release
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 
@@ -416,11 +580,21 @@ from a hidden repository, have won their first victory.
 
 ```{star-wars-intro}
 :align: justify
-:episode: Episode IV
-:subtitle: A New Release
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+It is a dark time for Rebel writers. Although the
+Death Sphinx has been deprecated, Imperial troops have
+driven the Rebel writers from their hidden repository
+and pursued them across the galaxy.
+
+Evading the dreaded Broken Links, a group of
+contributors led by Luke Skywriter has established a new
+secret branch on the remote server of Hoth.
+
+The evil lord Darth Builder, obsessed with finding young
+Skywriter, has dispatched thousands of error messages
+into the far reaches of the terminal....
 ```
 ::::
 :::::
@@ -435,13 +609,18 @@ from a hidden repository, have won their first victory.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :class: small-text
 :name: opening
+:episode: Episode VI
+:subtitle: Return of the Docs
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know ...
 ```
 
 See [the opening](#opening).
@@ -451,13 +630,18 @@ See [the opening](#opening).
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :class: small-text
    :name: opening
+   :episode: Episode VI
+   :subtitle: Return of the Docs
 
-   It is a period of documentation. Rebel writers, striking
-   from a hidden repository, have won their first victory.
+   Luke Skywriter has returned to his home repository of
+   Tatooine in an attempt to rescue his friend Font Solo
+   from the clutches of the vile gangster Javadoc the Hutt.
+
+   Little does Luke know ...
 
 See :ref:`the opening <opening>`.
 ```
@@ -468,7 +652,7 @@ For example, this CSS makes the scrolling text of that crawl smaller. The text i
 80px, or 35px on screens up to 720px wide, so the CSS leaves small screens as they
 are:
 
-```css
+```{code-block} css
 @media screen and (min-width: 721px) {
   .star-wars-intro.small-text .main-content {
     font-size: 48px;
@@ -478,7 +662,7 @@ are:
 
 Save it as `_static/custom.css` and add it in `conf.py`:
 
-```python
+```{code-block} python
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 ```
@@ -491,9 +675,20 @@ html_css_files = ["custom.css"]
 
 ```{star-wars-intro}
 :class: small-text
+:episode: Episode VI
+:subtitle: Return of the Docs
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
+
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 ::::
 
@@ -501,9 +696,20 @@ from a hidden repository, have won their first victory.
 Default
 
 ```{star-wars-intro}
+:episode: Episode VI
+:subtitle: Return of the Docs
 
-It is a period of documentation. Rebel writers, striking
-from a hidden repository, have won their first victory.
+Luke Skywriter has returned to his home repository of
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know that the GALACTIC EMPIRE WEB has
+secretly begun development on a new generator even more
+powerful than the first dreaded Death Sphinx.
+
+When completed, this ultimate generator will spell
+certain doom for the small band of Rebel writers
+struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::

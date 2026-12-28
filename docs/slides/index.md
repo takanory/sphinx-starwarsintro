@@ -52,7 +52,7 @@ galaxy....
 :subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, ...
+Death Sphinx has been deprecated, Imperial troops ...
 ```
 ````
 
@@ -71,7 +71,7 @@ Opening
    :subtitle: The Build Strikes Back
 
    It is a dark time for Rebel writers. Although the
-   Death Sphinx has been deprecated, ...
+   Death Sphinx has been deprecated, Imperial troops ...
 ```
 
 ### Opening
@@ -114,7 +114,10 @@ into the far reaches of the terminal....
 :subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
-Tatooine ...
+Tatooine in an attempt to rescue his friend Font Solo
+from the clutches of the vile gangster Javadoc the Hutt.
+
+Little does Luke know ...
 ```
 ````
 
@@ -131,7 +134,10 @@ Final episode
    :subtitle: Return of the Docs
 
    Luke Skywriter has returned to his home repository of
-   Tatooine ...
+   Tatooine in an attempt to rescue his friend Font Solo
+   from the clutches of the vile gangster Javadoc the Hutt.
+
+   Little does Luke know ...
 ```
 
 ### Final episode
