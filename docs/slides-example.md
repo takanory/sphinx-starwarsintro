@@ -23,7 +23,7 @@ To give the whole slide to the crawl, put it after a `revealjs-break` with
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ## Opening
 
 ```{revealjs-break}
@@ -47,7 +47,7 @@ Evading the dreaded Broken Links, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 Opening
 -------
 
@@ -79,7 +79,7 @@ is too low and its logo is not centered. Set `height` to fit both:
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ## With a title
 
 ```{star-wars-intro}
@@ -99,7 +99,7 @@ Little does Luke know ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 With a title
 ------------
 

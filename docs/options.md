@@ -31,7 +31,7 @@ beginning.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 
@@ -47,7 +47,7 @@ During the sprint, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :intro-text: A long time ago in a galaxy far, far away....
 
@@ -96,7 +96,7 @@ are made smaller to fit the width.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX DOCS
 
@@ -113,7 +113,7 @@ Evading the dreaded Broken Links, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX DOCS
 
@@ -160,7 +160,7 @@ it is relative to the document, or to the source directory if it starts with
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
@@ -177,7 +177,7 @@ Little does Luke know ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
@@ -227,7 +227,7 @@ only one of them.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :episode: Episode IV
 :subtitle: A New Extension
@@ -244,7 +244,7 @@ During the sprint, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :episode: Episode IV
    :subtitle: A New Extension
@@ -319,7 +319,7 @@ number is faster. The default is 120 seconds, or 100 seconds on screens up to
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :duration: 60
 
@@ -336,7 +336,7 @@ Evading the dreaded Broken Links, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :duration: 60
 
@@ -408,7 +408,7 @@ without a unit has no effect. The width always fills the space available.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :height: 300px
 
@@ -424,7 +424,7 @@ Little does Luke know ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :height: 300px
 
@@ -491,7 +491,7 @@ stays centered.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :align: center
 :episode: Episode V
@@ -510,7 +510,7 @@ Evading the dreaded Broken Links, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :align: center
    :episode: Episode V
@@ -609,7 +609,7 @@ into the far reaches of the terminal....
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :class: small-text
 :name: opening
@@ -630,7 +630,7 @@ See [the opening](#opening).
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :class: small-text
    :name: opening
@@ -652,7 +652,7 @@ For example, this CSS makes the scrolling text of that crawl smaller. The text i
 80px, or 35px on screens up to 720px wide, so the CSS leaves small screens as they
 are:
 
-```css
+```{code-block} css
 @media screen and (min-width: 721px) {
   .star-wars-intro.small-text .main-content {
     font-size: 48px;
@@ -662,7 +662,7 @@ are:
 
 Save it as `_static/custom.css` and add it in `conf.py`:
 
-```python
+```{code-block} python
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 ```

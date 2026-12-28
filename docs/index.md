@@ -5,6 +5,7 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 # sphinx-starwarsintro
 
 ```{star-wars-intro}
+:intro-text: A long time ago in a galaxy far, far away....
 :logo-image: images/logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
@@ -36,8 +37,9 @@ slides. Reload the page to play the crawl above again.
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
+:intro-text: A long time ago in a galaxy far, far away....
 :logo-image: images/logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
@@ -62,8 +64,9 @@ galaxy....
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
+   :intro-text: A long time ago in a galaxy far, far away....
    :logo-image: images/logo.svg
    :episode: Episode IV
    :subtitle: A New Extension
@@ -109,7 +112,7 @@ configuration
 The extension requires Python 3.11 or later and Sphinx 8 or later. It is not on
 PyPI yet, so install it from GitHub:
 
-```bash
+```{code-block} bash
 pip install git+https://github.com/takanory/sphinx-starwarsintro.git
 ```
 
@@ -117,7 +120,7 @@ To write in Markdown, also install
 [MyST Parser](https://myst-parser.readthedocs.io/). To make slides, also install
 [sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/):
 
-```bash
+```{code-block} bash
 pip install myst-parser sphinx-revealjs
 ```
 
@@ -125,7 +128,7 @@ pip install myst-parser sphinx-revealjs
 
 Add the extensions you use to `conf.py`:
 
-```python
+```{code-block} python
 extensions = [
     "myst_parser",  # only for Markdown
     "sphinx_revealjs",  # only for slides
@@ -143,7 +146,7 @@ Use the `star-wars-intro` directive:
 :::{tab-item} Markdown
 :sync: md
 
-````markdown
+````{code-block} markdown
 ```{star-wars-intro}
 :logo: SPHINX
 :episode: Episode IV
@@ -161,7 +164,7 @@ During the sprint, ...
 :::{tab-item} reStructuredText
 :sync: rst
 
-```rst
+```{code-block} rst
 .. star-wars-intro::
    :logo: SPHINX
    :episode: Episode IV
@@ -189,7 +192,7 @@ In slides, it starts when its slide is shown.
 Build HTML documents or slides with the `Makefile` that `sphinx-quickstart`
 creates:
 
-```bash
+```{code-block} bash
 make html
 make revealjs
 ```
