@@ -39,10 +39,12 @@ to the ultimate extension.
 ```
 
 ```{star-wars-intro}
+:logo-image: logo.svg
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for the documentation.
+It is a dark time for the documentation. The build has
+failed, ...
 ```
 ````
 
@@ -56,10 +58,12 @@ Opening
    :notitle:
 
 .. star-wars-intro::
+   :logo-image: logo.svg
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for the documentation.
+   It is a dark time for the documentation. The build has
+   failed, ...
 ```
 
 ### Opening
@@ -69,10 +73,21 @@ Opening
 ```
 
 ```{star-wars-intro}
+:logo: SPHINX STAR WARS INTRO
+:logo-image: ../images/logo.svg
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for the documentation.
+It is a dark time for the documentation. The build has
+failed, and countless warnings have driven the writers
+from their hidden repository.
+
+Led by a young maintainer, a small group of contributors
+has set up a new branch on the remote server of Hoth.
+
+Determined to find them, the broken links have sent
+thousands of error messages into the far reaches of
+the terminal....
 ```
 
 ## Usage with title
@@ -84,10 +99,12 @@ It is a dark time for the documentation.
 
 ```{star-wars-intro}
 :height: 580px
+:logo-image: logo.svg
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-The writers have returned to their repository.
+The writers have returned to their repository, on a
+mission ...
 ```
 ````
 
@@ -99,20 +116,33 @@ Final episode
 
 .. star-wars-intro::
    :height: 580px
+   :logo-image: logo.svg
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   The writers have returned to their repository.
+   The writers have returned to their repository, on a
+   mission ...
 ```
 
 ### Final episode
 
 ```{star-wars-intro}
 :height: 580px
+:logo: SPHINX STAR WARS INTRO
+:logo-image: ../images/logo.svg
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-The writers have returned to their repository.
+The writers have returned to their repository, on a
+mission to rescue the pages that were lost in the
+great migration.
+
+Little do they know that a new and even larger table
+of contents is under construction. When completed, it
+will bring order to every document in the galaxy.
+
+Only one task remains before the final release: to
+fix the last warning and build the docs once more....
 ```
 
 ## Learn more
