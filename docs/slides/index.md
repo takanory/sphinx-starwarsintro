@@ -147,7 +147,7 @@ fix the last warning and build the docs once more....
 
 ## Learn more
 
-See the documentation for all options:
+See the documentation for all options:\
 <a href="https://sphinx-starwarsintro.readthedocs.io/" target="_blank">sphinx-starwarsintro.readthedocs.io</a>
 
 If you like it, please star it on GitHub ⭐
