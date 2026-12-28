@@ -103,6 +103,7 @@ in slides.
 options
 slides-example
 configuration
+changelog
 ```
 
 ## Getting started
