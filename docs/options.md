@@ -4,7 +4,9 @@ og:description: All options of the star-wars-intro directive, with examples in r
 
 # Options
 
-All options of the `star-wars-intro` directive can be omitted.
+All options of the `star-wars-intro` directive can be omitted. The crawls on this
+page show one moment of the animation. Press **Play** to see them from the
+beginning.
 
 | Option | Description | Default |
 | --- | --- | --- |
@@ -50,6 +52,19 @@ It is a period of documentation.
 :::
 ::::
 
+:::::{div} demo
+:style: "--at: 1s"
+
+::::{div}
+```{star-wars-intro}
+:intro-text: A long time ago in a galaxy far, far away....
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
+
 ## Logo
 
 The logo shrinks into the distance before the text scrolls. `logo` shows text.
@@ -82,6 +97,19 @@ It is a period of documentation.
 ```
 :::
 ::::
+
+:::::{div} demo
+:style: "--at: 2.6s"
+
+::::{div}
+```{star-wars-intro}
+:logo: SPHINX DOCS
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 `logo-image` shows an image instead. The path works as in the `image` directive:
 it is relative to the document, or to the source directory if it starts with
@@ -116,6 +144,20 @@ It is a period of documentation.
 :::
 ::::
 
+:::::{div} demo
+:style: "--at: 2.6s"
+
+::::{div}
+```{star-wars-intro}
+:logo: SPHINX STAR WARS INTRO
+:logo-image: images/logo.svg
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
+
 Use a wide image. A tall one can be cut off at the top and bottom.
 
 ## Heading
@@ -134,7 +176,8 @@ only one of them.
 :episode: Episode IV
 :subtitle: A New Release
 
-It is a period of documentation.
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
 ```
 ````
 :::
@@ -147,10 +190,38 @@ It is a period of documentation.
    :episode: Episode IV
    :subtitle: A New Release
 
-   It is a period of documentation.
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
 ```
 :::
 ::::
+
+:::::{div} demo demo-2
+:style: "--at: 12s"
+
+::::{div}
+Both
+
+```{star-wars-intro}
+:episode: Episode IV
+:subtitle: A New Release
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+Only `subtitle`
+
+```{star-wars-intro}
+:subtitle: A New Release
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 ## Speed
 
@@ -168,7 +239,8 @@ number is faster. The default is 120 seconds, or 100 seconds on screens up to
 ```{star-wars-intro}
 :duration: 60
 
-It is a period of documentation.
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
 ```
 ````
 :::
@@ -180,10 +252,38 @@ It is a period of documentation.
 .. star-wars-intro::
    :duration: 60
 
-   It is a period of documentation.
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
 ```
 :::
 ::::
+
+Both crawls are shown at the same moment:
+
+:::::{div} demo demo-2
+:style: "--at: 10s"
+
+::::{div}
+`:duration: 60`
+
+```{star-wars-intro}
+:duration: 60
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+Default
+
+```{star-wars-intro}
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 ## Height
 
@@ -198,9 +298,10 @@ without a unit has no effect. The width always fills the space available.
 
 ````markdown
 ```{star-wars-intro}
-:height: 600px
+:height: 300px
 
-It is a period of documentation.
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
 ```
 ````
 :::
@@ -210,12 +311,38 @@ It is a period of documentation.
 
 ```rst
 .. star-wars-intro::
-   :height: 600px
+   :height: 300px
 
-   It is a period of documentation.
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
 ```
 :::
 ::::
+
+:::::{div} demo demo-2
+:style: "--at: 9s"
+
+::::{div}
+`:height: 300px`
+
+```{star-wars-intro}
+:height: 300px
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+Default (`480px`)
+
+```{star-wars-intro}
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 ## Alignment
 
@@ -231,8 +358,11 @@ stays centered.
 ````markdown
 ```{star-wars-intro}
 :align: center
+:episode: Episode IV
+:subtitle: A New Release
 
-It is a period of documentation.
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
 ```
 ````
 :::
@@ -243,11 +373,57 @@ It is a period of documentation.
 ```rst
 .. star-wars-intro::
    :align: center
+   :episode: Episode IV
+   :subtitle: A New Release
 
-   It is a period of documentation.
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
 ```
 :::
 ::::
+
+:::::{div} demo demo-3
+:style: "--at: 18s"
+
+::::{div}
+`left`
+
+```{star-wars-intro}
+:align: left
+:episode: Episode IV
+:subtitle: A New Release
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+`center`
+
+```{star-wars-intro}
+:align: center
+:episode: Episode IV
+:subtitle: A New Release
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+`justify` (default)
+
+```{star-wars-intro}
+:align: justify
+:episode: Episode IV
+:subtitle: A New Release
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 ## Class and name
 
@@ -264,7 +440,8 @@ It is a period of documentation.
 :class: small-text
 :name: opening
 
-It is a period of documentation.
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
 ```
 
 See [the opening](#opening).
@@ -279,7 +456,8 @@ See [the opening](#opening).
    :class: small-text
    :name: opening
 
-   It is a period of documentation.
+   It is a period of documentation. Rebel writers, striking
+   from a hidden repository, have won their first victory.
 
 See :ref:`the opening <opening>`.
 ```
@@ -304,5 +482,30 @@ Save it as `_static/custom.css` and add it in `conf.py`:
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 ```
+
+:::::{div} demo demo-2
+:style: "--at: 14s"
+
+::::{div}
+`:class: small-text`
+
+```{star-wars-intro}
+:class: small-text
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+
+::::{div}
+Default
+
+```{star-wars-intro}
+
+It is a period of documentation. Rebel writers, striking
+from a hidden repository, have won their first victory.
+```
+::::
+:::::
 
 For slides, use `revealjs_static_path` and `revealjs_css_files` instead.
