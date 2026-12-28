@@ -1,6 +1,9 @@
-# Star Wars Intro
+# sphinx-starwarsintro
 
-**sphinx-starwarsintro** shows a Star Wars-style opening crawl in your slides.
+## Overview
+
+**sphinx-starwarsintro** is a Sphinx extension that shows a Star Wars-style
+opening crawl in your documents and slides.
 
 These slides are an example of using it with
 <a href="https://sphinx-revealjs.readthedocs.io/" target="_blank">sphinx-revealjs</a>.
@@ -24,11 +27,11 @@ During the battle, they managed to publish the secret plans
 to the ultimate extension.
 ```
 
-## Without the title
+## Basic usage (without title)
 
-In Markdown:
+### Markdown
 
-````markdown
+````myst
 ## Opening
 
 ```{revealjs-break}
@@ -43,9 +46,7 @@ It is a dark time for the documentation.
 ```
 ````
 
-## Without the title
-
-In reStructuredText:
+### reStructuredText
 
 ```rst
 Opening
@@ -61,7 +62,7 @@ Opening
    It is a dark time for the documentation.
 ```
 
-## Opening
+### Opening
 
 ```{revealjs-break}
 :notitle:
@@ -74,11 +75,11 @@ Opening
 It is a dark time for the documentation.
 ```
 
-## With the title
+## Usage with title
 
-In Markdown:
+### Markdown
 
-````markdown
+````myst
 ## Final episode
 
 ```{star-wars-intro}
@@ -90,9 +91,7 @@ The writers have returned to their repository.
 ```
 ````
 
-## With the title
-
-In reStructuredText:
+### reStructuredText
 
 ```rst
 Final episode
@@ -106,7 +105,7 @@ Final episode
    The writers have returned to their repository.
 ```
 
-## Final episode
+### Final episode
 
 ```{star-wars-intro}
 :height: 580px
@@ -119,15 +118,12 @@ The writers have returned to their repository.
 ## Learn more
 
 See the documentation for all options:
-
 <a href="https://sphinx-starwarsintro.readthedocs.io/" target="_blank">sphinx-starwarsintro.readthedocs.io</a>
 
-## Give it a star ⭐
+If you like it, please star it on GitHub ⭐
 
-If you like it, please star it on GitHub:
-
-<div style="zoom: 2.5">
-<a class="github-button" href="https://github.com/takanory/sphinx-starwarsintro" data-icon="octicon-star" data-size="large" aria-label="Star takanory/sphinx-starwarsintro on GitHub" target="_blank">Star</a>
+<div class="star-button">
+<a class="github-button" href="https://github.com/takanory/sphinx-starwarsintro" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star takanory/sphinx-starwarsintro on GitHub">Star</a>
 </div>
 
 <script async src="https://buttons.github.io/buttons.js"></script>
