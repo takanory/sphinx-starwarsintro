@@ -126,4 +126,8 @@ See the documentation for all options:
 
 If you like it, please star it on GitHub:
 
-<a href="https://github.com/takanory/sphinx-starwarsintro" target="_blank">github.com/takanory/sphinx-starwarsintro</a>
+<div style="zoom: 2.5">
+<a class="github-button" href="https://github.com/takanory/sphinx-starwarsintro" data-icon="octicon-star" data-size="large" aria-label="Star takanory/sphinx-starwarsintro on GitHub" target="_blank">Star</a>
+</div>
+
+<script async src="https://buttons.github.io/buttons.js"></script>
