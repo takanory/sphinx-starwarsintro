@@ -32,8 +32,10 @@ INTRO_STYLE = (
     "position: absolute; inset: 0 14.5%; font-size: 2.5cqw; "
     "display: flex; align-items: center; justify-content: center"
 )
-# The space between the heading and the body on the starwarsintro.css website.
-BODY_STYLE = "margin-top: 3.6em"
+# starwarsintro.css centers the lines. A style attribute cannot be set on the <p>.
+INTRO_CSS = ".star-wars-intro > div > p.intro-text { text-align: left }"
+# Leave a blank line between the heading and the body.
+BODY_STYLE = "margin-top: 1lh"
 SLIDE_CSS = """
 /* Start the crawl when its slide is shown. Reveal.js prepares slides in advance. */
 .reveal section:not(.present) .star-wars-intro * { animation: none }
@@ -176,6 +178,7 @@ def add_css(
         return
     if not any(doctree.findall(star_wars_intro)):
         return
+    context["metatags"] += f"<style>{INTRO_CSS}</style>"
     url = app.config.starwarsintro_css_url
     if is_revealjs(app.builder):
         # sphinx-revealjs copies the stylesheet list before Sphinx resets it for
