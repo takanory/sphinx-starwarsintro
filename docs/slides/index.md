@@ -31,7 +31,7 @@ to the ultimate extension.
 
 ### Markdown
 
-````myst
+````{code-block} markdown
 ## Opening
 
 ```{revealjs-break}
@@ -50,7 +50,7 @@ failed, ...
 
 ### reStructuredText
 
-```rst
+```{code-block} rst
 Opening
 -------
 
@@ -94,7 +94,7 @@ the terminal....
 
 ### Markdown
 
-````myst
+````{code-block} markdown
 ## Final episode
 
 ```{star-wars-intro}
@@ -110,7 +110,7 @@ mission ...
 
 ### reStructuredText
 
-```rst
+```{code-block} rst
 Final episode
 -------------
 
@@ -152,8 +152,6 @@ See the documentation for all options:
 
 If you like it, please star it on GitHub ⭐
 
-<div class="star-button">
 <a class="github-button" href="https://github.com/takanory/sphinx-starwarsintro" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star takanory/sphinx-starwarsintro on GitHub">Star</a>
-</div>
 
 <script async src="https://buttons.github.io/buttons.js"></script>
