@@ -42,8 +42,8 @@ Then use the `star-wars-intro` directive:
    from a hidden repository, have won their first victory.
 ```
 
-See [the documentation](docs/index.md) for all options, Markdown, slides and
-configuration.
+See [the documentation](https://sphinx-starwarsintro.readthedocs.io/) for all
+options, Markdown, slides and configuration.
 
 ## Development
 
