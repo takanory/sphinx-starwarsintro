@@ -5,7 +5,9 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 # sphinx-starwarsintro
 
 ```{hint}
-日本語の説明は{doc}`こちら <japanese>`です。
+For documentation in Japanese, see {doc}`japanese`.
+
+日本語の説明は{doc}`japanese`を参照してください。
 ```
 
 ```{star-wars-intro}
@@ -153,6 +155,7 @@ Use the `star-wars-intro` directive:
 
 ````{code-block} markdown
 ```{star-wars-intro}
+:intro-text: A long time ago in a galaxy far, far away....
 :logo-image: logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
@@ -171,6 +174,7 @@ During the sprint, ...
 
 ```{code-block} rst
 .. star-wars-intro::
+   :intro-text: A long time ago in a galaxy far, far away....
    :logo-image: logo.svg
    :episode: Episode IV
    :subtitle: A New Extension

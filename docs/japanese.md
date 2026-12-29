@@ -109,6 +109,7 @@ extensions = [
 
 ````{code-block} markdown
 ```{star-wars-intro}
+:intro-text: 遠い昔　はるか彼方の銀河で…
 :logo-image: logo.svg
 :episode: エピソード4
 :subtitle: 新たなる拡張
@@ -125,6 +126,7 @@ extensions = [
 
 ```{code-block} rst
 .. star-wars-intro::
+   :intro-text: 遠い昔　はるか彼方の銀河で…
    :logo-image: logo.svg
    :episode: エピソード4
    :subtitle: 新たなる拡張

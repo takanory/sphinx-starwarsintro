@@ -61,6 +61,7 @@ Markdown:
 
 ````markdown
 ```{star-wars-intro}
+:intro-text: 遠い昔　はるか彼方の銀河で…
 :logo-image: logo.svg
 :episode: エピソード4
 :subtitle: 新たなる拡張
@@ -75,6 +76,7 @@ reStructuredText:
 
 ```rst
 .. star-wars-intro::
+   :intro-text: 遠い昔　はるか彼方の銀河で…
    :logo-image: logo.svg
    :episode: エピソード4
    :subtitle: 新たなる拡張
