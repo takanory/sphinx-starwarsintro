@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 (2026-12-29)
 
 - Break Japanese logo text only at spaces, not within words.
 - Add space between the lines of logo text, so Japanese text does not overlap.
+- Add a README and documentation in Japanese.
 
 ## 0.1.0 (2026-12-29)
 
