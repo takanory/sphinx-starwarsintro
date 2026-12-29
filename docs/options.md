@@ -35,9 +35,8 @@ beginning.
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
 During the sprint, ...
 ```
@@ -51,9 +50,8 @@ During the sprint, ...
 .. star-wars-intro::
    :intro-text: A long time ago in a galaxy far, far away....
 
-   It is a period of writing. Rebel writers, typing from a
-   hidden repository, have published their first page
-   against the evil Galactic Empire Web.
+   It is a period of writing. Rebel writers, typing from a hidden repository,
+   have published their first page against the evil Galactic Empire Web.
 
    During the sprint, ...
 ```
@@ -67,19 +65,16 @@ During the sprint, ...
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
-During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, the
-DEATH SPHINX, a tool with enough power to build an
-entire website.
+During the sprint, Rebel developers managed to fork the secret code of the
+Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+build an entire website.
 
-Pursued by the Empire's sinister deadlines, Princess
-Layer races home with her laptop, custodian of the forked
-code that can save her people and restore freedom to the
-galaxy....
+Pursued by the Empire's sinister deadlines, Princess Layer races home with
+her laptop, custodian of the forked code that can save her people and restore
+freedom to the galaxy....
 ```
 ::::
 :::::
@@ -102,10 +97,9 @@ are made smaller to fit the width.
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
 Evading the dreaded Broken Links, ...
 ```
@@ -121,10 +115,9 @@ Evading the dreaded Broken Links, ...
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for Rebel writers. Although the
-   Death Sphinx has been deprecated, Imperial troops have
-   driven the Rebel writers from their hidden repository
-   and pursued them across the galaxy.
+   It is a dark time for Rebel writers. Although the Death Sphinx has been
+   deprecated, Imperial troops have driven the Rebel writers from their hidden
+   repository and pursued them across the galaxy.
 
    Evading the dreaded Broken Links, ...
 ```
@@ -140,18 +133,16 @@ Evading the dreaded Broken Links, ...
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 :::::
@@ -173,9 +164,9 @@ it is relative to the document, or to the source directory if it starts with
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
 Little does Luke know ...
 ```
@@ -192,9 +183,9 @@ Little does Luke know ...
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   Luke Skywriter has returned to his home repository of
-   Tatooine in an attempt to rescue his friend Font Solo
-   from the clutches of the vile gangster Javadoc the Hutt.
+   Luke Skywriter has returned to his home repository of Tatooine in an attempt
+   to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+   the Hutt.
 
    Little does Luke know ...
 ```
@@ -211,17 +202,16 @@ Little does Luke know ...
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
-Little does Luke know that the GALACTIC EMPIRE WEB has
-secretly begun development on a new generator even more
-powerful than the first dreaded Death Sphinx.
+Little does Luke know that the GALACTIC EMPIRE WEB has secretly begun
+development on a new generator even more powerful than the first dreaded
+Death Sphinx.
 
-When completed, this ultimate generator will spell
-certain doom for the small band of Rebel writers
-struggling to restore freedom to the galaxy....
+When completed, this ultimate generator will spell certain doom for the small
+band of Rebel writers struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::
@@ -244,9 +234,8 @@ only one of them.
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
 During the sprint, ...
 ```
@@ -261,9 +250,8 @@ During the sprint, ...
    :episode: Episode IV
    :subtitle: A New Extension
 
-   It is a period of writing. Rebel writers, typing from a
-   hidden repository, have published their first page
-   against the evil Galactic Empire Web.
+   It is a period of writing. Rebel writers, typing from a hidden repository,
+   have published their first page against the evil Galactic Empire Web.
 
    During the sprint, ...
 ```
@@ -280,19 +268,16 @@ Both
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
-During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, the
-DEATH SPHINX, a tool with enough power to build an
-entire website.
+During the sprint, Rebel developers managed to fork the secret code of the
+Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+build an entire website.
 
-Pursued by the Empire's sinister deadlines, Princess
-Layer races home with her laptop, custodian of the forked
-code that can save her people and restore freedom to the
-galaxy....
+Pursued by the Empire's sinister deadlines, Princess Layer races home with
+her laptop, custodian of the forked code that can save her people and restore
+freedom to the galaxy....
 ```
 ::::
 
@@ -302,19 +287,16 @@ Only `subtitle`
 ```{star-wars-intro}
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
-During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, the
-DEATH SPHINX, a tool with enough power to build an
-entire website.
+During the sprint, Rebel developers managed to fork the secret code of the
+Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+build an entire website.
 
-Pursued by the Empire's sinister deadlines, Princess
-Layer races home with her laptop, custodian of the forked
-code that can save her people and restore freedom to the
-galaxy....
+Pursued by the Empire's sinister deadlines, Princess Layer races home with
+her laptop, custodian of the forked code that can save her people and restore
+freedom to the galaxy....
 ```
 ::::
 :::::
@@ -337,10 +319,9 @@ number is faster. The default is 120 seconds, or 100 seconds on screens up to
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
 Evading the dreaded Broken Links, ...
 ```
@@ -356,10 +337,9 @@ Evading the dreaded Broken Links, ...
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for Rebel writers. Although the
-   Death Sphinx has been deprecated, Imperial troops have
-   driven the Rebel writers from their hidden repository
-   and pursued them across the galaxy.
+   It is a dark time for Rebel writers. Although the Death Sphinx has been
+   deprecated, Imperial troops have driven the Rebel writers from their hidden
+   repository and pursued them across the galaxy.
 
    Evading the dreaded Broken Links, ...
 ```
@@ -379,18 +359,16 @@ Both crawls are shown at the same moment:
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 
@@ -401,18 +379,16 @@ Default
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 :::::
@@ -434,9 +410,9 @@ without a unit has no effect. The width always fills the space available.
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
 Little does Luke know ...
 ```
@@ -452,9 +428,9 @@ Little does Luke know ...
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   Luke Skywriter has returned to his home repository of
-   Tatooine in an attempt to rescue his friend Font Solo
-   from the clutches of the vile gangster Javadoc the Hutt.
+   Luke Skywriter has returned to his home repository of Tatooine in an attempt
+   to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+   the Hutt.
 
    Little does Luke know ...
 ```
@@ -472,17 +448,16 @@ Little does Luke know ...
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
-Little does Luke know that the GALACTIC EMPIRE WEB has
-secretly begun development on a new generator even more
-powerful than the first dreaded Death Sphinx.
+Little does Luke know that the GALACTIC EMPIRE WEB has secretly begun
+development on a new generator even more powerful than the first dreaded
+Death Sphinx.
 
-When completed, this ultimate generator will spell
-certain doom for the small band of Rebel writers
-struggling to restore freedom to the galaxy....
+When completed, this ultimate generator will spell certain doom for the small
+band of Rebel writers struggling to restore freedom to the galaxy....
 ```
 ::::
 
@@ -493,17 +468,16 @@ Default (`480px`)
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
-Little does Luke know that the GALACTIC EMPIRE WEB has
-secretly begun development on a new generator even more
-powerful than the first dreaded Death Sphinx.
+Little does Luke know that the GALACTIC EMPIRE WEB has secretly begun
+development on a new generator even more powerful than the first dreaded
+Death Sphinx.
 
-When completed, this ultimate generator will spell
-certain doom for the small band of Rebel writers
-struggling to restore freedom to the galaxy....
+When completed, this ultimate generator will spell certain doom for the small
+band of Rebel writers struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::
@@ -525,10 +499,9 @@ stays centered.
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
 Evading the dreaded Broken Links, ...
 ```
@@ -544,10 +517,9 @@ Evading the dreaded Broken Links, ...
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
-   It is a dark time for Rebel writers. Although the
-   Death Sphinx has been deprecated, Imperial troops have
-   driven the Rebel writers from their hidden repository
-   and pursued them across the galaxy.
+   It is a dark time for Rebel writers. Although the Death Sphinx has been
+   deprecated, Imperial troops have driven the Rebel writers from their hidden
+   repository and pursued them across the galaxy.
 
    Evading the dreaded Broken Links, ...
 ```
@@ -565,18 +537,16 @@ Evading the dreaded Broken Links, ...
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 
@@ -588,18 +558,16 @@ into the far reaches of the terminal....
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 
@@ -611,18 +579,16 @@ into the far reaches of the terminal....
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
-It is a dark time for Rebel writers. Although the
-Death Sphinx has been deprecated, Imperial troops have
-driven the Rebel writers from their hidden repository
-and pursued them across the galaxy.
+It is a dark time for Rebel writers. Although the Death Sphinx has been
+deprecated, Imperial troops have driven the Rebel writers from their hidden
+repository and pursued them across the galaxy.
 
-Evading the dreaded Broken Links, a group of
-contributors led by Luke Skywriter has established a new
-secret branch on the remote server of Hoth.
+Evading the dreaded Broken Links, a group of contributors led by Luke
+Skywriter has established a new secret branch on the remote server of Hoth.
 
-The evil lord Darth Builder, obsessed with finding young
-Skywriter, has dispatched thousands of error messages
-into the far reaches of the terminal....
+The evil lord Darth Builder, obsessed with finding young Skywriter, has
+dispatched thousands of error messages into the far reaches of the
+terminal....
 ```
 ::::
 :::::
@@ -644,9 +610,9 @@ into the far reaches of the terminal....
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
 Little does Luke know ...
 ```
@@ -665,9 +631,9 @@ See [the opening](#opening).
    :episode: Episode VI
    :subtitle: Return of the Docs
 
-   Luke Skywriter has returned to his home repository of
-   Tatooine in an attempt to rescue his friend Font Solo
-   from the clutches of the vile gangster Javadoc the Hutt.
+   Luke Skywriter has returned to his home repository of Tatooine in an attempt
+   to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+   the Hutt.
 
    Little does Luke know ...
 
@@ -706,17 +672,16 @@ html_css_files = ["custom.css"]
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
-Little does Luke know that the GALACTIC EMPIRE WEB has
-secretly begun development on a new generator even more
-powerful than the first dreaded Death Sphinx.
+Little does Luke know that the GALACTIC EMPIRE WEB has secretly begun
+development on a new generator even more powerful than the first dreaded
+Death Sphinx.
 
-When completed, this ultimate generator will spell
-certain doom for the small band of Rebel writers
-struggling to restore freedom to the galaxy....
+When completed, this ultimate generator will spell certain doom for the small
+band of Rebel writers struggling to restore freedom to the galaxy....
 ```
 ::::
 
@@ -727,17 +692,16 @@ Default
 :episode: Episode VI
 :subtitle: Return of the Docs
 
-Luke Skywriter has returned to his home repository of
-Tatooine in an attempt to rescue his friend Font Solo
-from the clutches of the vile gangster Javadoc the Hutt.
+Luke Skywriter has returned to his home repository of Tatooine in an attempt
+to rescue his friend Font Solo from the clutches of the vile gangster Javadoc
+the Hutt.
 
-Little does Luke know that the GALACTIC EMPIRE WEB has
-secretly begun development on a new generator even more
-powerful than the first dreaded Death Sphinx.
+Little does Luke know that the GALACTIC EMPIRE WEB has secretly begun
+development on a new generator even more powerful than the first dreaded
+Death Sphinx.
 
-When completed, this ultimate generator will spell
-certain doom for the small band of Rebel writers
-struggling to restore freedom to the galaxy....
+When completed, this ultimate generator will spell certain doom for the small
+band of Rebel writers struggling to restore freedom to the galaxy....
 ```
 ::::
 :::::

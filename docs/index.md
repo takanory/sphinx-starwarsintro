@@ -26,19 +26,16 @@ with an opening crawl.
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
-During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, the
-DEATH SPHINX, a tool with enough power to build an
-entire website.
+During the sprint, Rebel developers managed to fork the secret code of the
+Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+build an entire website.
 
-Pursued by the Empire's sinister deadlines, Princess
-Layer races home with her laptop, custodian of the forked
-code that can save her people and restore freedom to the
-galaxy....
+Pursued by the Empire's sinister deadlines, Princess Layer races home with
+her laptop, custodian of the forked code that can save her people and restore
+freedom to the galaxy....
 ```
 
 Reload the page to play the crawl above again.
@@ -58,19 +55,16 @@ Reload the page to play the crawl above again.
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
-During the sprint, Rebel developers managed to fork the
-secret code of the Empire's ultimate generator, the
-DEATH SPHINX, a tool with enough power to build an
-entire website.
+During the sprint, Rebel developers managed to fork the secret code of the
+Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+build an entire website.
 
-Pursued by the Empire's sinister deadlines, Princess
-Layer races home with her laptop, custodian of the forked
-code that can save her people and restore freedom to the
-galaxy....
+Pursued by the Empire's sinister deadlines, Princess Layer races home with
+her laptop, custodian of the forked code that can save her people and restore
+freedom to the galaxy....
 ```
 ````
 :::
@@ -85,19 +79,16 @@ galaxy....
    :episode: Episode IV
    :subtitle: A New Extension
 
-   It is a period of writing. Rebel writers, typing from a
-   hidden repository, have published their first page
-   against the evil Galactic Empire Web.
+   It is a period of writing. Rebel writers, typing from a hidden repository,
+   have published their first page against the evil Galactic Empire Web.
 
-   During the sprint, Rebel developers managed to fork the
-   secret code of the Empire's ultimate generator, the
-   DEATH SPHINX, a tool with enough power to build an
-   entire website.
+   During the sprint, Rebel developers managed to fork the secret code of the
+   Empire's ultimate generator, the DEATH SPHINX, a tool with enough power to
+   build an entire website.
 
-   Pursued by the Empire's sinister deadlines, Princess
-   Layer races home with her laptop, custodian of the forked
-   code that can save her people and restore freedom to the
-   galaxy....
+   Pursued by the Empire's sinister deadlines, Princess Layer races home with
+   her laptop, custodian of the forked code that can save her people and restore
+   freedom to the galaxy....
 ```
 :::
 ::::
@@ -168,9 +159,8 @@ Use the `star-wars-intro` directive:
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
 During the sprint, ...
 ```
@@ -187,9 +177,8 @@ During the sprint, ...
    :episode: Episode IV
    :subtitle: A New Extension
 
-   It is a period of writing. Rebel writers, typing from a
-   hidden repository, have published their first page
-   against the evil Galactic Empire Web.
+   It is a period of writing. Rebel writers, typing from a hidden repository,
+   have published their first page against the evil Galactic Empire Web.
 
    During the sprint, ...
 ```

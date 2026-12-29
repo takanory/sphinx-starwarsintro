@@ -75,9 +75,8 @@ Markdown:
 :episode: Episode IV
 :subtitle: A New Extension
 
-It is a period of writing. Rebel writers, typing from a
-hidden repository, have published their first page
-against the evil Galactic Empire Web.
+It is a period of writing. Rebel writers, typing from a hidden repository,
+have published their first page against the evil Galactic Empire Web.
 
 During the sprint, ...
 ```
@@ -92,9 +91,8 @@ reStructuredText:
    :episode: Episode IV
    :subtitle: A New Extension
 
-   It is a period of writing. Rebel writers, typing from a
-   hidden repository, have published their first page
-   against the evil Galactic Empire Web.
+   It is a period of writing. Rebel writers, typing from a hidden repository,
+   have published their first page against the evil Galactic Empire Web.
 
    During the sprint, ...
 ```
