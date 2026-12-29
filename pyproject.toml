@@ -27,6 +27,7 @@ dependencies = ["Sphinx>=8"]
 [project.optional-dependencies]
 docs = [
   "furo",
+  "matplotlib",
   "myst-parser",
   "sphinx-copybutton",
   "sphinx-design",

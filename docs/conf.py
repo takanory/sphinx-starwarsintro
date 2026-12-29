@@ -1,3 +1,5 @@
+import sys
+
 from sphinx_starwarsintro import __version__
 
 project = "sphinx-starwarsintro"
@@ -28,10 +30,12 @@ html_favicon = "images/favicon.png"
 
 ogp_site_name = project
 ogp_description_length = 200
-ogp_image = "_static/ogp.png"  # The logo as PNG, because social media do not show SVG.
-ogp_image_alt = "SPHINX STAR WARS INTRO"
-ogp_custom_meta_tags = [
-    '<meta property="og:image:width" content="1200" />',
-    '<meta property="og:image:height" content="630" />',
-    '<meta name="twitter:card" content="summary_large_image" />',
-]
+# Cards generated for each page. They need a font with Japanese characters.
+ogp_social_cards = {
+    "image": "images/logo.png",  # SVG is not supported.
+    "font": "Noto Sans CJK JP",
+}
+if sys.platform == "darwin":
+    ogp_social_cards["font"] = "Hiragino Maru Gothic Pro"
+elif sys.platform == "win32":
+    ogp_social_cards["font"] = "MS Gothic"

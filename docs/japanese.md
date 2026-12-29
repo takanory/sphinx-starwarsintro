@@ -1,8 +1,9 @@
 ---
 og:description: sphinx-starwarsintroの日本語ドキュメント。使い方、すべてのオプション、スライドでの例をまとめています。
+ogp_description_length: 40
 ---
 
-# sphinx-starwarsintro（日本語）
+# sphinx-starwarsintro (日本語)
 
 ```{star-wars-intro}
 :intro-text: 遠い昔　はるか彼方の銀河で…
