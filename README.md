@@ -1,5 +1,7 @@
 # sphinx-starwarsintro
 
+English | [日本語](https://github.com/takanory/sphinx-starwarsintro/blob/main/README.ja.md)
+
 [![PyPI][pypi-badge]][pypi-link]
 [![Python versions][versions-badge]][pypi-link]
 [![CI][ci-badge]][ci-link]
@@ -65,7 +67,8 @@ Markdown:
 
 ````markdown
 ```{star-wars-intro}
-:logo: SPHINX
+:intro-text: A long time ago in a galaxy far, far away....
+:logo-image: logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
 
@@ -81,7 +84,8 @@ reStructuredText:
 
 ```rst
 .. star-wars-intro::
-   :logo: SPHINX
+   :intro-text: A long time ago in a galaxy far, far away....
+   :logo-image: logo.svg
    :episode: Episode IV
    :subtitle: A New Extension
 

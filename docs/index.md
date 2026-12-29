@@ -4,6 +4,12 @@ og:description: A Sphinx extension that shows a Star Wars-style opening crawl in
 
 # sphinx-starwarsintro
 
+```{hint}
+For documentation in Japanese, see {doc}`japanese`.
+
+日本語の説明は{doc}`japanese`を参照してください。
+```
+
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 :logo-image: images/logo.svg
@@ -104,6 +110,7 @@ options
 slides-example
 configuration
 changelog
+japanese
 ```
 
 ## Getting started
@@ -148,7 +155,8 @@ Use the `star-wars-intro` directive:
 
 ````{code-block} markdown
 ```{star-wars-intro}
-:logo: SPHINX
+:intro-text: A long time ago in a galaxy far, far away....
+:logo-image: logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
 
@@ -166,7 +174,8 @@ During the sprint, ...
 
 ```{code-block} rst
 .. star-wars-intro::
-   :logo: SPHINX
+   :intro-text: A long time ago in a galaxy far, far away....
+   :logo-image: logo.svg
    :episode: Episode IV
    :subtitle: A New Extension
 
@@ -180,8 +189,7 @@ During the sprint, ...
 ::::
 
 The body is required. It can contain the usual markup, such as several
-paragraphs, emphasis and links. Everything else is set with {doc}`options
-<options>`.
+paragraphs and links. Everything else is set with {doc}`options <options>`.
 
 In HTML documents, the crawl starts when the page is loaded, not when it is
 scrolled into view. Put it near the top of the page, and use only one on each page.

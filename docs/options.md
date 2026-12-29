@@ -98,7 +98,9 @@ are made smaller to fit the width.
 
 ````{code-block} markdown
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
 Death Sphinx has been deprecated, Imperial troops have
@@ -115,7 +117,9 @@ Evading the dreaded Broken Links, ...
 
 ```{code-block} rst
 .. star-wars-intro::
-   :logo: SPHINX DOCS
+   :logo: STARWARS INTRO
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
 
    It is a dark time for Rebel writers. Although the
    Death Sphinx has been deprecated, Imperial troops have
@@ -132,7 +136,9 @@ Evading the dreaded Broken Links, ...
 
 ::::{div}
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
 Death Sphinx has been deprecated, Imperial troops have
@@ -164,6 +170,8 @@ it is relative to the document, or to the source directory if it starts with
 ```{star-wars-intro}
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
+:episode: Episode VI
+:subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
@@ -181,6 +189,8 @@ Little does Luke know ...
 .. star-wars-intro::
    :logo: SPHINX STAR WARS INTRO
    :logo-image: images/logo.svg
+   :episode: Episode VI
+   :subtitle: Return of the Docs
 
    Luke Skywriter has returned to his home repository of
    Tatooine in an attempt to rescue his friend Font Solo
@@ -198,6 +208,8 @@ Little does Luke know ...
 ```{star-wars-intro}
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
+:episode: Episode VI
+:subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
@@ -322,6 +334,8 @@ number is faster. The default is 120 seconds, or 100 seconds on screens up to
 ````{code-block} markdown
 ```{star-wars-intro}
 :duration: 60
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
 Death Sphinx has been deprecated, Imperial troops have
@@ -339,6 +353,8 @@ Evading the dreaded Broken Links, ...
 ```{code-block} rst
 .. star-wars-intro::
    :duration: 60
+   :episode: Episode V
+   :subtitle: The Build Strikes Back
 
    It is a dark time for Rebel writers. Although the
    Death Sphinx has been deprecated, Imperial troops have
@@ -360,6 +376,8 @@ Both crawls are shown at the same moment:
 
 ```{star-wars-intro}
 :duration: 60
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
 Death Sphinx has been deprecated, Imperial troops have
@@ -380,6 +398,8 @@ into the far reaches of the terminal....
 Default
 
 ```{star-wars-intro}
+:episode: Episode V
+:subtitle: The Build Strikes Back
 
 It is a dark time for Rebel writers. Although the
 Death Sphinx has been deprecated, Imperial troops have
@@ -411,6 +431,8 @@ without a unit has no effect. The width always fills the space available.
 ````{code-block} markdown
 ```{star-wars-intro}
 :height: 300px
+:episode: Episode VI
+:subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
@@ -427,6 +449,8 @@ Little does Luke know ...
 ```{code-block} rst
 .. star-wars-intro::
    :height: 300px
+   :episode: Episode VI
+   :subtitle: Return of the Docs
 
    Luke Skywriter has returned to his home repository of
    Tatooine in an attempt to rescue his friend Font Solo
@@ -438,13 +462,15 @@ Little does Luke know ...
 ::::
 
 :::::{div} demo demo-2
-:style: "--at: 9s"
+:style: "--at: 14s"
 
 ::::{div}
 `:height: 300px`
 
 ```{star-wars-intro}
 :height: 300px
+:episode: Episode VI
+:subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
@@ -464,6 +490,8 @@ struggling to restore freedom to the galaxy....
 Default (`480px`)
 
 ```{star-wars-intro}
+:episode: Episode VI
+:subtitle: Return of the Docs
 
 Luke Skywriter has returned to his home repository of
 Tatooine in an attempt to rescue his friend Font Solo
