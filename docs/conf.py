@@ -27,3 +27,10 @@ html_logo = "images/logo.svg"
 
 ogp_site_name = project
 ogp_description_length = 200
+ogp_image = "_static/ogp.png"  # The logo as PNG, because social media do not show SVG.
+ogp_image_alt = "SPHINX STAR WARS INTRO"
+ogp_custom_meta_tags = [
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
+    '<meta name="twitter:card" content="summary_large_image" />',
+]
