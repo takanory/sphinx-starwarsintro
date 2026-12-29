@@ -29,6 +29,7 @@
 .star-wars-intro .main-logo {
   inset: 0;
   width: auto;
+  line-height: 1; /* Keep lines of Japanese text from overlapping. */
   word-break: keep-all; /* Break Japanese text only at spaces. */
 }
 

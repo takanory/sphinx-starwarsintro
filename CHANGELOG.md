@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Break Japanese logo text only at spaces, not within words.
+- Add space between the lines of logo text, so Japanese text does not overlap.
 
 ## 0.1.0 (2026-12-29)
 
