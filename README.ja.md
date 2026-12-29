@@ -1,0 +1,126 @@
+# sphinx-starwarsintro
+
+[English](README.md) | 日本語
+
+[![PyPI][pypi-badge]][pypi-link]
+[![Python versions][versions-badge]][pypi-link]
+[![CI][ci-badge]][ci-link]
+[![Documentation status][rtd-badge]][rtd-link]
+[![PyPI - Downloads][downloads-badge]][downloads-link]
+[![License][license-badge]][license-link]
+
+[pypi-badge]: https://img.shields.io/pypi/v/sphinx-starwarsintro.svg
+[pypi-link]: https://pypi.org/project/sphinx-starwarsintro/
+[versions-badge]: https://img.shields.io/pypi/pyversions/sphinx-starwarsintro.svg
+[ci-badge]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml/badge.svg?branch=main
+[ci-link]: https://github.com/takanory/sphinx-starwarsintro/actions/workflows/ci.yml
+[rtd-badge]: https://readthedocs.org/projects/sphinx-starwarsintro/badge/?version=latest
+[rtd-link]: https://sphinx-starwarsintro.readthedocs.io/
+[downloads-badge]: https://img.shields.io/pypi/dm/sphinx-starwarsintro.svg
+[downloads-link]: https://pypistats.org/packages/sphinx-starwarsintro
+[license-badge]: https://img.shields.io/pypi/l/sphinx-starwarsintro.svg
+[license-link]: https://github.com/takanory/sphinx-starwarsintro/blob/main/LICENSE
+
+スター・ウォーズ風のオープニングを、Sphinxのドキュメントと[sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)のスライドに表示するSphinx拡張です。
+
+表示効果には、CDNから読み込む[starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/)を使っています。JavaScriptは不要です。
+
+![冒頭の文字が現れ、ロゴが遠くへ縮み、本文が星空の中を流れていく](docs/images/crawl.gif)
+
+## インストール
+
+Python 3.11以降とSphinx 8以降が必要です。
+
+```bash
+pip install sphinx-starwarsintro
+```
+
+Markdownで書く場合は[MyST Parser](https://myst-parser.readthedocs.io/)、スライドを作る場合は[sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/)もインストールします。
+
+```bash
+pip install myst-parser sphinx-revealjs
+```
+
+## 拡張を有効にする
+
+使う拡張を`conf.py`に追加します。
+
+```python
+extensions = [
+    "myst_parser",  # Markdownで書く場合のみ
+    "sphinx_revealjs",  # スライドを作る場合のみ
+    "sphinx_starwarsintro",
+]
+```
+
+## オープニングを書く
+
+`star-wars-intro`ディレクティブを使います。
+
+Markdown:
+
+````markdown
+```{star-wars-intro}
+:logo: SPHINX
+:episode: エピソード4
+:subtitle: 新たなる拡張
+
+時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、...
+```
+````
+
+reStructuredText:
+
+```rst
+.. star-wars-intro::
+   :logo: SPHINX
+   :episode: エピソード4
+   :subtitle: 新たなる拡張
+
+   時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、...
+```
+
+日本語の段落は、途中で改行せずに1行で書いてください。改行すると、ブラウザによってはその位置に空白が入ります。
+
+すべてのオプションとスライドの例は、[日本語のドキュメント](https://sphinx-starwarsintro.readthedocs.io/en/latest/ja.html)を参照してください。
+
+## ビルド
+
+`sphinx-quickstart`が作る`Makefile`で、HTMLのドキュメントやスライドをビルドします。
+
+```bash
+make html
+make revealjs
+```
+
+## 開発
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e '.[docs,test]'
+pytest
+```
+
+ドキュメントをビルドし、続けて、その中に埋め込むスライドの例をビルドします。
+
+```bash
+cd docs
+make html
+make revealjs
+```
+
+`docs/_build/html/index.html`を開くと、結果を確認できます。
+
+## リリース
+
+1. `src/sphinx_starwarsintro/__init__.py`の`__version__`と`CHANGELOG.md`を更新し、`main`にマージします。
+2. `v0.1.0`のように、`v`とバージョンをつなげたタグでGitHubのリリースを公開します。リリース用のワークフローが、パッケージをPyPIにアップロードします。
+
+## ライセンス
+
+[MIT][license-link]です。starwarsintro.cssは[Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro)が作成したもので、こちらもMIT Licenseです。
+
+ロゴの`docs/images/logo.svg`は、MIT Licenseの対象外です。文字の形は、Boba Fontsのフリーウェアフォント[Star Jedi](https://www.dafont.com/star-jedi.font)から変換したものです。「STAR WARS」の部分はスター・ウォーズのロゴを再現したもので、ロゴの権利はその所有者に帰属します。
+
+これは非公式のファンプロジェクトです。LucasfilmおよびDisneyとは提携しておらず、承認も受けていません。Star WarsはLucasfilm Ltd.の商標です。

@@ -104,6 +104,7 @@ options
 slides-example
 configuration
 changelog
+日本語 <ja>
 ```
 
 ## Getting started

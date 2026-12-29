@@ -1,5 +1,7 @@
 # sphinx-starwarsintro
 
+English | [日本語](https://github.com/takanory/sphinx-starwarsintro/blob/main/README.ja.md)
+
 [![PyPI][pypi-badge]][pypi-link]
 [![Python versions][versions-badge]][pypi-link]
 [![CI][ci-badge]][ci-link]
