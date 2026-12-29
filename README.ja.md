@@ -23,9 +23,9 @@
 
 スター・ウォーズ風のオープニングを、Sphinxのドキュメントと[sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)のスライドに表示するSphinx拡張です。
 
-表示効果には、CDNから読み込む[starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/)を使っています。JavaScriptは不要です。
+エフェクトには、CDNから読み込む[starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/)を使っています。JavaScriptは不要です。
 
-![冒頭の文字が現れ、ロゴが遠くへ縮み、本文が星空の中を流れていく](docs/images/crawl.gif)
+![冒頭の文字が現れ、ロゴが遠ざかって小さくなり、本文が星空の中を流れていく](docs/images/crawl-ja.gif)
 
 ## インストール
 
@@ -35,7 +35,7 @@ Python 3.11以降とSphinx 8以降が必要です。
 pip install sphinx-starwarsintro
 ```
 
-Markdownで書く場合は[MyST Parser](https://myst-parser.readthedocs.io/)、スライドを作る場合は[sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/)もインストールします。
+Markdownで書く場合は[MyST Parser](https://myst-parser.readthedocs.io/)、スライドを作る場合は[sphinx-revealjs](https://sphinx-revealjs.readthedocs.io/)もあわせてインストールします。
 
 ```bash
 pip install myst-parser sphinx-revealjs
@@ -43,7 +43,7 @@ pip install myst-parser sphinx-revealjs
 
 ## 拡張を有効にする
 
-使う拡張を`conf.py`に追加します。
+`conf.py`に拡張機能を追加します。
 
 ```python
 extensions = [
@@ -61,11 +61,13 @@ Markdown:
 
 ````markdown
 ```{star-wars-intro}
-:logo: SPHINX
+:logo-image: logo.svg
 :episode: エピソード4
 :subtitle: 新たなる拡張
 
-時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、...
+時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、邪悪な銀河帝国Webに対抗する最初のページを公開した。
+
+スプリントのさなか、...
 ```
 ````
 
@@ -73,16 +75,18 @@ reStructuredText:
 
 ```rst
 .. star-wars-intro::
-   :logo: SPHINX
+   :logo-image: logo.svg
    :episode: エピソード4
    :subtitle: 新たなる拡張
 
-   時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、...
+   時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、邪悪な銀河帝国Webに対抗する最初のページを公開した。
+
+   スプリントのさなか、...
 ```
 
 日本語の段落は、途中で改行せずに1行で書いてください。改行すると、ブラウザによってはその位置に空白が入ります。
 
-すべてのオプションとスライドの例は、[日本語のドキュメント](https://sphinx-starwarsintro.readthedocs.io/en/latest/ja.html)を参照してください。
+すべてのオプションとスライドの例は、[日本語のドキュメント](https://sphinx-starwarsintro.readthedocs.io/en/latest/japanese.html)を参照してください。
 
 ## ビルド
 
@@ -114,8 +118,8 @@ make revealjs
 
 ## リリース
 
-1. `src/sphinx_starwarsintro/__init__.py`の`__version__`と`CHANGELOG.md`を更新し、`main`にマージします。
-2. `v0.1.0`のように、`v`とバージョンをつなげたタグでGitHubのリリースを公開します。リリース用のワークフローが、パッケージをPyPIにアップロードします。
+1. `src/sphinx_starwarsintro/__init__.py`の`__version__`と`CHANGELOG.md`を更新し、`main`にマージする
+2. `v0.1.0`のように、`v`とバージョンをつなげたタグでGitHubのリリースを公開する。リリース用のワークフローが、パッケージをPyPIにアップロードする
 
 ## ライセンス
 

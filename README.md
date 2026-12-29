@@ -67,7 +67,7 @@ Markdown:
 
 ````markdown
 ```{star-wars-intro}
-:logo: SPHINX
+:logo-image: logo.svg
 :episode: Episode IV
 :subtitle: A New Extension
 
@@ -83,7 +83,7 @@ reStructuredText:
 
 ```rst
 .. star-wars-intro::
-   :logo: SPHINX
+   :logo-image: logo.svg
    :episode: Episode IV
    :subtitle: A New Extension
 
