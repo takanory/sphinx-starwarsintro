@@ -25,6 +25,8 @@
 
 エフェクトには、CDNから読み込む[starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/)を使っています。JavaScriptは不要です。
 
+**2027年は「スター・ウォーズ」公開50周年！** ドキュメントにもスライドにもオープニングを流して、世界中のファンと一緒に祝いましょう。
+
 ![冒頭の文字が現れ、ロゴが遠ざかって小さくなり、本文が星空の中を流れていく](docs/images/crawl-ja.gif)
 
 ## インストール
@@ -130,3 +132,5 @@ make revealjs
 ロゴの`docs/images/logo.svg`と、ロゴを含む画像は、MIT Licenseの対象外です。文字の形は、Boba Fontsのフリーウェアフォント[Star Jedi](https://www.dafont.com/star-jedi.font)から変換したものです。「STAR WARS」の部分はスター・ウォーズのロゴを再現したもので、ロゴの権利はその所有者に帰属します。
 
 これは非公式のファンプロジェクトです。LucasfilmおよびDisneyとは提携しておらず、承認も受けていません。Star WarsはLucasfilm Ltd.の商標です。
+
+**フォースと共にあらんことを**
