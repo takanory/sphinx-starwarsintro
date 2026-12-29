@@ -127,6 +127,6 @@ make revealjs
 
 [MIT][license-link]です。starwarsintro.cssは[Go Boldly Forward](https://github.com/GoBoldlyForward/starwarsintro)が作成したもので、こちらもMIT Licenseです。
 
-ロゴの`docs/images/logo.svg`は、MIT Licenseの対象外です。文字の形は、Boba Fontsのフリーウェアフォント[Star Jedi](https://www.dafont.com/star-jedi.font)から変換したものです。「STAR WARS」の部分はスター・ウォーズのロゴを再現したもので、ロゴの権利はその所有者に帰属します。
+ロゴの`docs/images/logo.svg`と、ロゴを含む画像は、MIT Licenseの対象外です。文字の形は、Boba Fontsのフリーウェアフォント[Star Jedi](https://www.dafont.com/star-jedi.font)から変換したものです。「STAR WARS」の部分はスター・ウォーズのロゴを再現したもので、ロゴの権利はその所有者に帰属します。
 
 これは非公式のファンプロジェクトです。LucasfilmおよびDisneyとは提携しておらず、承認も受けていません。Star WarsはLucasfilm Ltd.の商標です。
