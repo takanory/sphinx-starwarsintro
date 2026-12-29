@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Break Japanese logo text only at spaces, not within words.
+
 ## 0.1.0 (2026-12-29)
 
 The first release.
