@@ -27,6 +27,7 @@ html_css_files = ["demo.css"]
 html_js_files = ["demo.js"]
 html_logo = "images/logo.svg"
 html_favicon = "images/favicon.png"
+html_last_updated_fmt = "%Y-%m-%d"
 
 ogp_site_name = project
 ogp_description_length = 200
