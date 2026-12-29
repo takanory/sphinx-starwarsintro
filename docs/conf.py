@@ -24,6 +24,7 @@ html_static_path = ["_static"]
 html_css_files = ["demo.css"]
 html_js_files = ["demo.js"]
 html_logo = "images/logo.svg"
+html_favicon = "images/favicon.png"
 
 ogp_site_name = project
 ogp_description_length = 200

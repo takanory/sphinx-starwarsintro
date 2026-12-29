@@ -3,6 +3,7 @@ author = "Takanori Suzuki"
 
 extensions = ["myst_parser", "sphinx_revealjs", "sphinx_starwarsintro"]
 exclude_patterns = ["_build"]
+html_favicon = "../images/favicon.png"
 
 revealjs_style_theme = "black"
 revealjs_static_path = ["_static"]
