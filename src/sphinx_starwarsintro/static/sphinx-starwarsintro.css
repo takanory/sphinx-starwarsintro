@@ -29,6 +29,7 @@
 .star-wars-intro .main-logo {
   inset: 0;
   width: auto;
+  word-break: keep-all; /* Break Japanese text only at spaces. */
 }
 
 .star-wars-intro .main-logo > img {
