@@ -98,7 +98,7 @@ are made smaller to fit the width.
 
 ````{code-block} markdown
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
 :episode: Episode V
 :subtitle: The Build Strikes Back
 
@@ -117,7 +117,7 @@ Evading the dreaded Broken Links, ...
 
 ```{code-block} rst
 .. star-wars-intro::
-   :logo: SPHINX DOCS
+   :logo: STARWARS INTRO
    :episode: Episode V
    :subtitle: The Build Strikes Back
 
@@ -136,7 +136,7 @@ Evading the dreaded Broken Links, ...
 
 ::::{div}
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
 :episode: Episode V
 :subtitle: The Build Strikes Back
 

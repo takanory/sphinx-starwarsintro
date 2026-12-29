@@ -233,7 +233,7 @@ make revealjs
 
 ````{code-block} markdown
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
 :episode: エピソード5
 :subtitle: ビルドの逆襲
 
@@ -249,7 +249,7 @@ make revealjs
 
 ```{code-block} rst
 .. star-wars-intro::
-   :logo: SPHINX DOCS
+   :logo: STARWARS INTRO
    :episode: エピソード5
    :subtitle: ビルドの逆襲
 
@@ -265,7 +265,7 @@ make revealjs
 
 ::::{div}
 ```{star-wars-intro}
-:logo: SPHINX DOCS
+:logo: STARWARS INTRO
 :episode: エピソード5
 :subtitle: ビルドの逆襲
 
