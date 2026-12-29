@@ -1,5 +1,6 @@
 ---
 og:description: A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx documents and sphinx-revealjs slides.
+ogp_description_length: 111
 ---
 
 # sphinx-starwarsintro
@@ -9,6 +10,10 @@ For documentation in Japanese, see {doc}`japanese`.
 
 日本語の説明は{doc}`japanese`を参照してください。
 ```
+
+A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
+documents and [sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)
+slides.
 
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
@@ -31,9 +36,7 @@ code that can save her people and restore freedom to the
 galaxy....
 ```
 
-A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
-documents and [sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)
-slides. Reload the page to play the crawl above again.
+Reload the page to play the crawl above again.
 
 :::::{dropdown} Source of the crawl above
 

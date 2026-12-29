@@ -1,9 +1,11 @@
 ---
 og:description: sphinx-starwarsintroの日本語ドキュメント。使い方、すべてのオプション、スライドでの例をまとめています。
-ogp_description_length: 40
+ogp_description_length: 72
 ---
 
 # sphinx-starwarsintro (日本語)
+
+スター・ウォーズ風のオープニングを、Sphinxのドキュメントと[sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)のスライドに表示するSphinx拡張です。
 
 ```{star-wars-intro}
 :intro-text: 遠い昔　はるか彼方の銀河で…
@@ -18,7 +20,7 @@ ogp_description_length: 40
 帝国の不吉な締め切りに追われながら、レイヤー姫はノートPCを手に故郷へ急ぐ。人々を救い、銀河に自由を取り戻すことのできる、フォークされたコードの守り手として....
 ```
 
-スター・ウォーズ風のオープニングを、Sphinxのドキュメントと[sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)のスライドに表示するSphinx拡張です。ページを再読み込みすると、上のオープニングをもう一度再生します。
+ページを再読み込みすると、上のオープニングをもう一度再生します。
 
 :::::{dropdown} 上のオープニングのソース
 
