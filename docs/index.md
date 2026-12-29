@@ -15,6 +15,11 @@ A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx
 documents and [sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)
 slides.
 
+```{admonition} "A long time ago..." was 50 years ago
+Star Wars turns 50 in 2027. Celebrate by starting your own documents and slides
+with an opening crawl.
+```
+
 ```{star-wars-intro}
 :intro-text: A long time ago in a galaxy far, far away....
 :logo-image: images/logo.svg
@@ -212,3 +217,5 @@ make revealjs
 
 This is an unofficial fan project. It is not affiliated with or endorsed by
 Lucasfilm or Disney. Star Wars is a trademark of Lucasfilm Ltd.
+
+**May the Force be with you.**

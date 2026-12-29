@@ -7,6 +7,10 @@ ogp_description_length: 72
 
 スター・ウォーズ風のオープニングを、Sphinxのドキュメントと[sphinx-revealjs](https://github.com/attakei/sphinx-revealjs)のスライドに表示するSphinx拡張です。
 
+```{admonition} 「遠い昔　はるか彼方の銀河で…」から50年
+2027年は「スター・ウォーズ」公開50周年です。あなたのドキュメントも、あのオープニングで始めて、みんなで祝いましょう。
+```
+
 ```{star-wars-intro}
 :intro-text: 遠い昔　はるか彼方の銀河で…
 :logo-image: images/logo.svg
@@ -862,3 +866,5 @@ html_css_files = ["custom.css"]
 ---
 
 これは非公式のファンプロジェクトです。LucasfilmおよびDisneyとは提携しておらず、承認も受けていません。Star WarsはLucasfilm Ltd.の商標です。
+
+**フォースと共にあらんことを**

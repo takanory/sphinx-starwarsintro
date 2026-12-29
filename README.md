@@ -29,6 +29,9 @@ The effect comes from
 [starwarsintro.css](https://goboldlyforward.github.io/starwarsintro/), which is
 loaded from a CDN. No JavaScript is needed.
 
+**2027 marks 50 years of Star Wars!** Join fans around the world and roll an
+opening crawl in your documents and slides.
+
 ![The introductory text appears, the logo shrinks into the distance, and the text scrolls away among the stars](https://raw.githubusercontent.com/takanory/sphinx-starwarsintro/main/docs/images/crawl.gif)
 
 ## Install
@@ -149,3 +152,5 @@ reproduces the Star Wars logo, which belongs to its owner.
 
 This is an unofficial fan project. It is not affiliated with or endorsed by
 Lucasfilm or Disney. Star Wars is a trademark of Lucasfilm Ltd.
+
+**May the Force be with you.**
