@@ -129,6 +129,14 @@ make revealjs
 
 Open `docs/_build/html/index.html` to see the result.
 
+The images for social media, `docs/_static/og-*.png`, are made from
+`docs/og/card.html` with Google Chrome. After changing the card or the logo, update
+them on macOS, which has the fonts, and commit them:
+
+```bash
+make og-images
+```
+
 ## Release
 
 1. Update `__version__` in `src/sphinx_starwarsintro/__init__.py` and

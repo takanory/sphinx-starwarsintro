@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Source of the og:image cards. Run "make og-images" in docs to update them.
+     Open card.html?ja to see the Japanese card. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>og:image card</title>
+<style>
+  body {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    margin: 0;
+    overflow: hidden;
+    background: #000;
+  }
+  canvas {
+    position: absolute;
+  }
+  img {
+    position: absolute;
+    top: 26px;
+    left: 50%;
+    height: 230px;
+    transform: translateX(-50%);
+  }
+  .crawl {
+    position: absolute;
+    inset: 280px 0 0;
+    perspective: 420px;
+    perspective-origin: 50% -40%;
+  }
+  p {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    margin: 0;
+    color: #feda4a;
+    font: 700 70px/1.2 "Helvetica Neue", Arial, sans-serif;
+    /* Make the lines the same width, so both sides show the slant. */
+    text-align-last: justify;
+    white-space: nowrap;
+    transform: translateX(-50%) rotateX(40deg);
+    transform-origin: 50% 100%;
+  }
+  p:lang(ja) {
+    font-family: "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+  }
+  html:lang(en) p:lang(ja),
+  html:lang(ja) p:lang(en) {
+    display: none;
+  }
+</style>
+<body>
+  <canvas width="1200" height="630"></canvas>
+  <img src="../images/logo.svg" alt="">
+  <div class="crawl">
+    <p lang="en">A Sphinx extension that<br>shows a Star Wars-style<br>opening crawl in Sphinx<br>documents and slides....</p>
+    <p lang="ja">このSphinx拡張機能は<br>ドキュメントやスライドに<br>スター・ウォーズ風の<br>オープニングを表示する...</p>
+  </div>
+  <script>
+    if (location.search === "?ja") document.documentElement.lang = "ja";
+
+    // Use a fixed seed, so the stars are the same each time.
+    let seed = 1977;
+    const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const context = document.querySelector("canvas").getContext("2d");
+    for (let i = 0; i < 260; i++) {
+      context.fillStyle = `rgb(255 255 255 / ${0.25 + 0.65 * random()})`;
+      context.beginPath();
+      context.arc(1200 * random(), 630 * random(), 0.5 + 1.1 * random() ** 3, 0, 7);
+      context.fill();
+    }
+  </script>
+</body>
+</html>

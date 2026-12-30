@@ -120,6 +120,12 @@ make revealjs
 
 `docs/_build/html/index.html`を開くと、結果を確認できます。
 
+SNS用の画像`docs/_static/og-*.png`は、`docs/og/card.html`からGoogle Chromeで作ります。カードやロゴを変えたら、フォントがそろっているmacOSで次のコマンドを実行し、画像をコミットします。
+
+```bash
+make og-images
+```
+
 ## リリース
 
 1. `src/sphinx_starwarsintro/__init__.py`の`__version__`と`CHANGELOG.md`を更新し、`main`にマージする
