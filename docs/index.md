@@ -1,6 +1,11 @@
 ---
 og:description: A Sphinx extension that shows a Star Wars-style opening crawl in Sphinx documents and sphinx-revealjs slides.
 ogp_description_length: 111
+og:image: _static/og-en.png
+og:image:alt: The SPHINX STAR WARS INTRO logo above a description in the style of an opening crawl
+myst:
+  html_meta:
+    "twitter:card": summary_large_image
 ---
 
 # sphinx-starwarsintro

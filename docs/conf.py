@@ -15,7 +15,7 @@ extensions = [
     "sphinx_starwarsintro",
 ]
 # The slides are a separate project, built into the "slides" directory.
-exclude_patterns = ["_build", "slides"]
+exclude_patterns = ["_build", "og", "slides"]
 
 myst_enable_extensions = ["colon_fence", "deflist"]
 myst_heading_anchors = 3

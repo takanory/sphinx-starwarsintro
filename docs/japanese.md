@@ -1,6 +1,11 @@
 ---
 og:description: sphinx-starwarsintroの日本語ドキュメント。使い方、すべてのオプション、スライドでの例をまとめています。
 ogp_description_length: 72
+og:image: _static/og-ja.png
+og:image:alt: SPHINX STAR WARS INTROのロゴと、オープニング風に傾いた説明文
+myst:
+  html_meta:
+    "twitter:card": summary_large_image
 ---
 
 # sphinx-starwarsintro (日本語)
