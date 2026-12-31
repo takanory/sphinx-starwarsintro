@@ -39,6 +39,7 @@ class StarWarsIntro(SphinxDirective):
         "duration": directives.positive_int,
         "height": directives.length_or_percentage_or_unitless,
         "align": lambda arg: directives.choice(arg, ("left", "center", "justify")),
+        "lang": directives.unchanged_required,
         "class": directives.class_option,
         "name": directives.unchanged,
     }
@@ -51,6 +52,8 @@ class StarWarsIntro(SphinxDirective):
         self.set_source_info(root)
         if "height" in self.options:
             root["style"] = f"height: {self.options['height']}"
+        if "lang" in self.options:
+            root["lang"] = self.options["lang"]
         if "intro-text" in self.options:
             text = self.options["intro-text"]
             intro = nodes.paragraph(text, text, classes=["intro-text"])
@@ -108,7 +111,7 @@ class StarWarsIntro(SphinxDirective):
 def visit_div(self: Any, node: star_wars_intro) -> None:
     # EPUB shares the HTML visitors, but readers cannot be relied on to animate.
     if self.builder.name != "epub":
-        attrs = {"style": node["style"]} if "style" in node else {}
+        attrs = {key: node[key] for key in ("lang", "style") if key in node}
         self.body.append(self.starttag(node, "div", **attrs))
 
 

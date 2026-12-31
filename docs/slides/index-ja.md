@@ -15,6 +15,7 @@ orphan: true
 ```
 
 ```{star-wars-intro}
+:lang: ja
 :intro-text: 遠い昔　はるか彼方の銀河で…
 :logo: SPHINX STAR WARS INTRO
 :logo-image: ../images/logo.svg
@@ -72,6 +73,7 @@ orphan: true
 ```
 
 ```{star-wars-intro}
+:lang: ja
 :logo: SPHINX STAR WARS INTRO
 :logo-image: ../images/logo.svg
 :episode: エピソード5
@@ -123,6 +125,7 @@ orphan: true
 ### 最後のエピソード
 
 ```{star-wars-intro}
+:lang: ja
 :height: 580px
 :logo: SPHINX STAR WARS INTRO
 :logo-image: ../images/logo.svg
