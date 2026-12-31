@@ -13,7 +13,7 @@ from sphinx.util.docutils import SphinxDirective
 if TYPE_CHECKING:
     from sphinx.application import Sphinx
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 
 DEFAULT_CSS_URL = (
     "https://cdn.jsdelivr.net/npm/"
