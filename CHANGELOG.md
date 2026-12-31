@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-31)
 
 - Center the scrolling text, which was slightly off to the left.
 - Add the `lang` option. It lets Firefox justify Japanese text in a project whose
