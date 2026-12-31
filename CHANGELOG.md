@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Center the scrolling text, which was slightly off to the left.
+- Add the `lang` option. It lets Firefox justify Japanese text in a project whose
+  language is not Japanese.
+
 ## 0.1.1 (2026-12-29)
 
 - Break Japanese logo text only at spaces, not within words.

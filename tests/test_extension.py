@@ -16,6 +16,7 @@ Title
    :duration: 60
    :height: 600px
    :align: left
+   :lang: ja
    :class: extra
    :name: opening
 
@@ -55,6 +56,7 @@ def test_all_options(build, builder):
     html = (outdir / "index.html").read_text()
     for expected in (
         '<div class="star-wars-intro extra" id="opening"',
+        'lang="ja"',
         "height: 600px",
         '<p class="intro-text">A long time ago</p>',
         '<img alt="SPHINX" src="_images/logo.png"',

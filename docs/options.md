@@ -18,6 +18,7 @@ beginning.
 | [`duration`](#speed) | Seconds the text takes to scroll | `120` |
 | [`height`](#height) | Height of the crawl | `480px`, or `700px` in slides |
 | [`align`](#alignment) | Alignment of the text | `justify` |
+| [`lang`](#language) | Language of the text | language of the page |
 | [`class`](#class-and-name) | Additional CSS classes | none |
 | [`name`](#class-and-name) | Reference name | none |
 
@@ -592,6 +593,43 @@ terminal....
 ```
 ::::
 :::::
+
+## Language
+
+`lang` is the language code of the text, such as `ja`. Set it if the crawl is not
+in the `language` of `conf.py`. For example, Firefox does not justify Japanese text
+in a page marked as English, so the text looks off to the left.
+
+::::{tab-set}
+:sync-group: markup
+
+:::{tab-item} Markdown
+:sync: md
+
+````{code-block} markdown
+```{star-wars-intro}
+:lang: ja
+:episode: エピソード4
+:subtitle: 新たなる拡張
+
+時はライティングの時代。...
+```
+````
+:::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```{code-block} rst
+.. star-wars-intro::
+   :lang: ja
+   :episode: エピソード4
+   :subtitle: 新たなる拡張
+
+   時はライティングの時代。...
+```
+:::
+::::
 
 ## Class and name
 

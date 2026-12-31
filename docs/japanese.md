@@ -17,6 +17,7 @@ myst:
 ```
 
 ```{star-wars-intro}
+:lang: ja
 :intro-text: 遠い昔　はるか彼方の銀河で…
 :logo-image: images/logo.svg
 :episode: エピソード4
@@ -41,6 +42,7 @@ myst:
 
 ````{code-block} markdown
 ```{star-wars-intro}
+:lang: ja
 :intro-text: 遠い昔　はるか彼方の銀河で…
 :logo-image: images/logo.svg
 :episode: エピソード4
@@ -60,6 +62,7 @@ myst:
 
 ```{code-block} rst
 .. star-wars-intro::
+   :lang: ja
    :intro-text: 遠い昔　はるか彼方の銀河で…
    :logo-image: images/logo.svg
    :episode: エピソード4
@@ -179,6 +182,7 @@ make revealjs
 | [`duration`](#速さ) | 本文が流れる秒数 | `120` |
 | [`height`](#高さ) | オープニングの高さ | `480px`、スライドでは`700px` |
 | [`align`](#文字揃え) | 本文の揃え方 | `justify` |
+| [`lang`](#言語) | 本文の言語 | ページの言語 |
 | [`class`](#クラスと名前) | 追加するCSSクラス | なし |
 | [`name`](#クラスと名前) | 参照用の名前 | なし |
 
@@ -222,6 +226,7 @@ make revealjs
 
 ::::{div}
 ```{star-wars-intro}
+:lang: ja
 :intro-text: 遠い昔　はるか彼方の銀河で…
 
 時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、邪悪な銀河帝国Webに対抗する最初のページを公開した。
@@ -277,6 +282,7 @@ make revealjs
 
 ::::{div}
 ```{star-wars-intro}
+:lang: ja
 :logo: スター・ウォーズ イントロ
 :episode: エピソード5
 :subtitle: ビルドの逆襲
@@ -334,6 +340,7 @@ make revealjs
 
 ::::{div}
 ```{star-wars-intro}
+:lang: ja
 :logo: SPHINX STAR WARS INTRO
 :logo-image: images/logo.svg
 :episode: エピソード6
@@ -394,6 +401,7 @@ make revealjs
 両方
 
 ```{star-wars-intro}
+:lang: ja
 :episode: エピソード4
 :subtitle: 新たなる拡張
 
@@ -409,6 +417,7 @@ make revealjs
 `subtitle`のみ
 
 ```{star-wars-intro}
+:lang: ja
 :subtitle: 新たなる拡張
 
 時はライティングの時代。隠されたリポジトリからタイプする反乱軍の書き手たちは、邪悪な銀河帝国Webに対抗する最初のページを公開した。
@@ -468,6 +477,7 @@ make revealjs
 `:duration: 60`
 
 ```{star-wars-intro}
+:lang: ja
 :duration: 60
 :episode: エピソード5
 :subtitle: ビルドの逆襲
@@ -484,6 +494,7 @@ make revealjs
 デフォルト
 
 ```{star-wars-intro}
+:lang: ja
 :episode: エピソード5
 :subtitle: ビルドの逆襲
 
@@ -542,6 +553,7 @@ make revealjs
 `:height: 300px`
 
 ```{star-wars-intro}
+:lang: ja
 :height: 300px
 :episode: エピソード6
 :subtitle: ドキュメントの帰還
@@ -558,6 +570,7 @@ make revealjs
 デフォルト（`480px`）
 
 ```{star-wars-intro}
+:lang: ja
 :episode: エピソード6
 :subtitle: ドキュメントの帰還
 
@@ -616,6 +629,7 @@ make revealjs
 `left`
 
 ```{star-wars-intro}
+:lang: ja
 :align: left
 :episode: エピソード5
 :subtitle: ビルドの逆襲
@@ -632,6 +646,7 @@ make revealjs
 `center`
 
 ```{star-wars-intro}
+:lang: ja
 :align: center
 :episode: エピソード5
 :subtitle: ビルドの逆襲
@@ -648,6 +663,7 @@ make revealjs
 `justify`（デフォルト）
 
 ```{star-wars-intro}
+:lang: ja
 :align: justify
 :episode: エピソード5
 :subtitle: ビルドの逆襲
@@ -660,6 +676,41 @@ make revealjs
 ```
 ::::
 :::::
+
+### 言語
+
+`lang`には、`ja`のような言語コードを指定します。`conf.py`の`language`と異なる言語でオープニングを書く場合に使います。たとえばFirefoxは、英語のページにある日本語の行末をそろえないため、本文が左にずれて見えます。`conf.py`で`language = "ja"`を設定している場合、指定は不要です。
+
+::::{tab-set}
+:sync-group: markup
+
+:::{tab-item} Markdown
+:sync: md
+
+````{code-block} markdown
+```{star-wars-intro}
+:lang: ja
+:episode: エピソード4
+:subtitle: 新たなる拡張
+
+時はライティングの時代。...
+```
+````
+:::
+
+:::{tab-item} reStructuredText
+:sync: rst
+
+```{code-block} rst
+.. star-wars-intro::
+   :lang: ja
+   :episode: エピソード4
+   :subtitle: 新たなる拡張
+
+   時はライティングの時代。...
+```
+:::
+::::
 
 ### クラスと名前
 
@@ -730,6 +781,7 @@ html_css_files = ["custom.css"]
 `:class: small-text`
 
 ```{star-wars-intro}
+:lang: ja
 :class: small-text
 :episode: エピソード4
 :subtitle: 新たなる拡張
@@ -746,6 +798,7 @@ html_css_files = ["custom.css"]
 デフォルト
 
 ```{star-wars-intro}
+:lang: ja
 :episode: エピソード4
 :subtitle: 新たなる拡張
 
